@@ -1,0 +1,47 @@
+{
+  "config": {
+    "target": "boss_b",
+    "panel": "boss_b_rank40.json",
+    "extra": [
+      "--width",
+      "4",
+      "--branch-k",
+      "3",
+      "--max-depth",
+      "8",
+      "--max-finalists",
+      "6",
+      "--leaf-turns",
+      "1",
+      "--k-leaf-worlds",
+      "6",
+      "--confirm-worlds",
+      "16",
+      "--confirm-leaf-turns",
+      "2",
+      "--confirm-trigger",
+      "0.04",
+      "--verify-margin",
+      "0.04",
+      "--m-verify-worlds",
+      "16"
+    ],
+    "panel_sha256": "c113dbabcac294dda6eb56fde663bf42089f0c29fafabeb09c7f534037f289ad",
+    "probe_sha256": "ee54d033719d327c33c7064f4ed27f6f22305b05ae5a390149f554f8d441e30d"
+  },
+  "n_cases": 40,
+  "workers": [
+    {
+      "worker": 0,
+      "pid": 2405
+    },
+    {
+      "worker": 1,
+      "pid": 2426
+    },
+    {
+      "worker": 2,
+      "pid": 2451
+    }
+  ]
+}

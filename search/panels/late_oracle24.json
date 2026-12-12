@@ -1,0 +1,327 @@
+{
+  "name": "FOOL-late-oracle-24",
+  "character": "FOOL",
+  "ascension": 10,
+  "source": "FOOL-a10-dev1000 (losing runs with floor 44..47 card reward)",
+  "total_eligible_losses": 80,
+  "cases": [
+    {
+      "seed": "KXA8312RJQWA",
+      "floor": 46,
+      "visible_cards": [
+        "RAIN_SHOT",
+        "MOURNING_BLOW",
+        "LOCKED_IN"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "4J423GKE6H7M",
+      "floor": 44,
+      "visible_cards": [
+        "CHO_KI",
+        "CHO_READY",
+        "WAH_BLAST"
+      ],
+      "died_floor": 48,
+      "enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "FGZ3PPS0R7QV",
+      "floor": 44,
+      "visible_cards": [
+        "RAIN_SHOT",
+        "SONG_PATH",
+        "NOCK"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "F0JBOPEDL86H",
+      "floor": 44,
+      "visible_cards": [
+        "WAH_CHO",
+        "BOW_SMACK",
+        "HEAVY_SHOT"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "DP33PE2QTQH0",
+      "floor": 45,
+      "visible_cards": [
+        "CHO_CHORUS",
+        "SHOW_OFF",
+        "ECSTASY"
+      ],
+      "died_floor": 48,
+      "enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "71K00YF3FPJY",
+      "floor": 46,
+      "visible_cards": [
+        "BLOT_OUT_THE_SKY",
+        "NOCK",
+        "JEST",
+        "VIOLENT_CHORD"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "VMMS8F2P8YQ9",
+      "floor": 45,
+      "visible_cards": [
+        "KI_VERSE",
+        "WHISTLING_ARROWS",
+        "WAH_TOUCH"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "JCZMWQ4PF2EW",
+      "floor": 44,
+      "visible_cards": [
+        "WAH_CHO_KI",
+        "ECSTASY",
+        "BRIGHTEN_UP"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "YXH5274LX1K3",
+      "floor": 44,
+      "visible_cards": [
+        "BOW_SMACK",
+        "NOCK",
+        "KI_HOP"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "8RMTM5CBTJFA",
+      "floor": 45,
+      "visible_cards": [
+        "MOURNING_BLOW",
+        "TUNE",
+        "EXPLOSIVE_ARROWS"
+      ],
+      "died_floor": 48,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "443HTC8GVBXW",
+      "floor": 46,
+      "visible_cards": [
+        "BOW_SMACK",
+        "CHO_READY",
+        "RAIN_SHOT"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "B2RGW4FFMJNA",
+      "floor": 46,
+      "visible_cards": [
+        "ARROW_STAB",
+        "KI_WHIP",
+        "CHO_READY"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "PH82AYBX27VO",
+      "floor": 44,
+      "visible_cards": [
+        "VIOLENT_CHORD",
+        "CHO_READY",
+        "BLOT_OUT_THE_SKY"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "U3429HE4FT0L",
+      "floor": 44,
+      "visible_cards": [
+        "VITRIOL",
+        "VIOLENT_CHORD",
+        "ARROW_STAB"
+      ],
+      "died_floor": 48,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "10YMC4J76XYJ",
+      "floor": 44,
+      "visible_cards": [
+        "SORROWFUL_STRIKE",
+        "RAIN_SHOT",
+        "RECALL"
+      ],
+      "died_floor": 48,
+      "enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "SDSRFJZEMNT5",
+      "floor": 46,
+      "visible_cards": [
+        "KI_WHIP",
+        "JEST",
+        "PUNCH_OF_JOY"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "JAHF77CS017A",
+      "floor": 45,
+      "visible_cards": [
+        "KI_HOP",
+        "LOCKED_IN",
+        "WAH_TOUCH",
+        "EXPLOSIVE_ARROWS"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "DJN02SY96JCM",
+      "floor": 46,
+      "visible_cards": [
+        "WAH_HAMMER",
+        "WAH_TOUCH",
+        "CHO_READY"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "RKX1V32RBXIK",
+      "floor": 44,
+      "visible_cards": [
+        "KI_CHANT",
+        "KI_WHIP",
+        "WREST"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "X4YLZAPA617O",
+      "floor": 44,
+      "visible_cards": [
+        "HEAVY_SHOT",
+        "RECALL",
+        "TUNE"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "X09E92MG4AUD",
+      "floor": 44,
+      "visible_cards": [
+        "SHOW_OFF",
+        "JEST",
+        "PUNCH_OF_JOY"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "WJVJ7HHNH018",
+      "floor": 46,
+      "visible_cards": [
+        "WAH_SWEEP",
+        "UPROOT",
+        "STEADY_CADENCE"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "EZ9KHL00QARW",
+      "floor": 46,
+      "visible_cards": [
+        "RAIN_SHOT",
+        "STEADY_CADENCE",
+        "KI_REST"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "FUC2W91Z1ST1",
+      "floor": 45,
+      "visible_cards": [
+        "WAH_HAMMER",
+        "QUICK_SHOT",
+        "RECALL"
+      ],
+      "died_floor": 49,
+      "enemies": [
+        "QUEEN"
+      ]
+    }
+  ]
+}

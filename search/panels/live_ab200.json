@@ -1,0 +1,809 @@
+{
+  "name": "FOOL-live-beam-ab-200",
+  "character": "FOOL",
+  "ascension": 10,
+  "source": "private_fresh_stream",
+  "disjoint_from": "FOOL-a10-dev1000",
+  "cases": [
+    {
+      "idx": 0,
+      "seed": "QLS15PFUOH96"
+    },
+    {
+      "idx": 1,
+      "seed": "BO6Q53PDC5HJ"
+    },
+    {
+      "idx": 2,
+      "seed": "RBV0E9AU4L02"
+    },
+    {
+      "idx": 3,
+      "seed": "CJ9TX79QDX87"
+    },
+    {
+      "idx": 4,
+      "seed": "XD182TEOAOZI"
+    },
+    {
+      "idx": 5,
+      "seed": "IYS92S5XMRS6"
+    },
+    {
+      "idx": 6,
+      "seed": "148DCAWN9CYE"
+    },
+    {
+      "idx": 7,
+      "seed": "P4KWIUBFONST"
+    },
+    {
+      "idx": 8,
+      "seed": "IFR0U614SA6A"
+    },
+    {
+      "idx": 9,
+      "seed": "F0CDSZ8BO8RO"
+    },
+    {
+      "idx": 10,
+      "seed": "8QN5RXH46G2U"
+    },
+    {
+      "idx": 11,
+      "seed": "TVYTLMMX50A1"
+    },
+    {
+      "idx": 12,
+      "seed": "XALCR303W1RX"
+    },
+    {
+      "idx": 13,
+      "seed": "89BEEB8NHCCY"
+    },
+    {
+      "idx": 14,
+      "seed": "3NBWQ47L8LW0"
+    },
+    {
+      "idx": 15,
+      "seed": "5XW1Y66MRSZF"
+    },
+    {
+      "idx": 16,
+      "seed": "K0KJYMTOG2R1"
+    },
+    {
+      "idx": 17,
+      "seed": "U65GK0VKQ55M"
+    },
+    {
+      "idx": 18,
+      "seed": "YOB52CYO26RP"
+    },
+    {
+      "idx": 19,
+      "seed": "PQDZ3Q48G85V"
+    },
+    {
+      "idx": 20,
+      "seed": "8ZZ0XPM6JWPF"
+    },
+    {
+      "idx": 21,
+      "seed": "R6Q0M5EA3QJJ"
+    },
+    {
+      "idx": 22,
+      "seed": "VV4DC2P1JIXQ"
+    },
+    {
+      "idx": 23,
+      "seed": "0I0L5E9VVUZE"
+    },
+    {
+      "idx": 24,
+      "seed": "240S4MK88KKQ"
+    },
+    {
+      "idx": 25,
+      "seed": "PZZNE2B6OJYM"
+    },
+    {
+      "idx": 26,
+      "seed": "5DEM3CRKMLU9"
+    },
+    {
+      "idx": 27,
+      "seed": "7U0O2HHREWJ1"
+    },
+    {
+      "idx": 28,
+      "seed": "QAJG8OMWJWYL"
+    },
+    {
+      "idx": 29,
+      "seed": "P5LMH0VDBCG1"
+    },
+    {
+      "idx": 30,
+      "seed": "OCSY2W0TP41A"
+    },
+    {
+      "idx": 31,
+      "seed": "F5OETZ3G1YQV"
+    },
+    {
+      "idx": 32,
+      "seed": "IIRO0DTEHPHA"
+    },
+    {
+      "idx": 33,
+      "seed": "1J5FF7KRG8LU"
+    },
+    {
+      "idx": 34,
+      "seed": "E9C5Q230BMML"
+    },
+    {
+      "idx": 35,
+      "seed": "0UT7X83GIPRG"
+    },
+    {
+      "idx": 36,
+      "seed": "6YBNHSZXB781"
+    },
+    {
+      "idx": 37,
+      "seed": "A456ZW9GJS6N"
+    },
+    {
+      "idx": 38,
+      "seed": "HKG4VM8Z4E8E"
+    },
+    {
+      "idx": 39,
+      "seed": "V6ANG7DUQPN5"
+    },
+    {
+      "idx": 40,
+      "seed": "K8MXPVMT1KE7"
+    },
+    {
+      "idx": 41,
+      "seed": "PSZ4CK9SW6C4"
+    },
+    {
+      "idx": 42,
+      "seed": "W88X1EF8CGI5"
+    },
+    {
+      "idx": 43,
+      "seed": "CD1N33W4QNMR"
+    },
+    {
+      "idx": 44,
+      "seed": "XH1WJKSW4HFJ"
+    },
+    {
+      "idx": 45,
+      "seed": "04NCPC3OEDVH"
+    },
+    {
+      "idx": 46,
+      "seed": "LWP850FK7JRU"
+    },
+    {
+      "idx": 47,
+      "seed": "2LTDGRHXAAWB"
+    },
+    {
+      "idx": 48,
+      "seed": "Z0MB2MOB7O2E"
+    },
+    {
+      "idx": 49,
+      "seed": "GQ71GP5M1PAB"
+    },
+    {
+      "idx": 50,
+      "seed": "YAM7AXM56BPU"
+    },
+    {
+      "idx": 51,
+      "seed": "689M3HEXC60U"
+    },
+    {
+      "idx": 52,
+      "seed": "OSRTY1MSCWBC"
+    },
+    {
+      "idx": 53,
+      "seed": "V8U2F0SXOEAY"
+    },
+    {
+      "idx": 54,
+      "seed": "AHQ196MXID0U"
+    },
+    {
+      "idx": 55,
+      "seed": "FPHZO12KHCUB"
+    },
+    {
+      "idx": 56,
+      "seed": "QW1J2RRJIBV6"
+    },
+    {
+      "idx": 57,
+      "seed": "VGYRPS84BEB3"
+    },
+    {
+      "idx": 58,
+      "seed": "CTBLGH39THD7"
+    },
+    {
+      "idx": 59,
+      "seed": "UJODVW5EYCT3"
+    },
+    {
+      "idx": 60,
+      "seed": "5VL6TY5DF9K0"
+    },
+    {
+      "idx": 61,
+      "seed": "WVTYI0F73XXE"
+    },
+    {
+      "idx": 62,
+      "seed": "8CP7BRP93OIO"
+    },
+    {
+      "idx": 63,
+      "seed": "5K7KXOO4GXK7"
+    },
+    {
+      "idx": 64,
+      "seed": "FH3FM7W2AOU0"
+    },
+    {
+      "idx": 65,
+      "seed": "YUJALM6BLYHJ"
+    },
+    {
+      "idx": 66,
+      "seed": "D2YBJG4PWGUR"
+    },
+    {
+      "idx": 67,
+      "seed": "LOZ0RCY8PD0I"
+    },
+    {
+      "idx": 68,
+      "seed": "SG1P32NKCBEY"
+    },
+    {
+      "idx": 69,
+      "seed": "DRKIVCMT58QH"
+    },
+    {
+      "idx": 70,
+      "seed": "BVLFKZ5D93JL"
+    },
+    {
+      "idx": 71,
+      "seed": "DXYM1S6PXSRU"
+    },
+    {
+      "idx": 72,
+      "seed": "YSXOPB3ZIDFS"
+    },
+    {
+      "idx": 73,
+      "seed": "CR9CFVEYUJ53"
+    },
+    {
+      "idx": 74,
+      "seed": "VDX1GVC1NRQX"
+    },
+    {
+      "idx": 75,
+      "seed": "QZQ101WBNV9J"
+    },
+    {
+      "idx": 76,
+      "seed": "UZIQ55QTW3JH"
+    },
+    {
+      "idx": 77,
+      "seed": "DF0QCA6JROF7"
+    },
+    {
+      "idx": 78,
+      "seed": "0HJX9HTDL53Q"
+    },
+    {
+      "idx": 79,
+      "seed": "PETG2BGFPTWW"
+    },
+    {
+      "idx": 80,
+      "seed": "WBWMOFWEACVA"
+    },
+    {
+      "idx": 81,
+      "seed": "E4ABIJEKTYMT"
+    },
+    {
+      "idx": 82,
+      "seed": "6ZGEDFA4C7T0"
+    },
+    {
+      "idx": 83,
+      "seed": "IFIMO9ZD4Z3C"
+    },
+    {
+      "idx": 84,
+      "seed": "4BXUH2644MGI"
+    },
+    {
+      "idx": 85,
+      "seed": "WCDW27AHIZ7N"
+    },
+    {
+      "idx": 86,
+      "seed": "2DYVC8WVE4BN"
+    },
+    {
+      "idx": 87,
+      "seed": "5SHTAKEHWJB2"
+    },
+    {
+      "idx": 88,
+      "seed": "EPUMOM27W3CJ"
+    },
+    {
+      "idx": 89,
+      "seed": "FURX5K6P8NW2"
+    },
+    {
+      "idx": 90,
+      "seed": "HEJ8F7372W4I"
+    },
+    {
+      "idx": 91,
+      "seed": "7PX9Z6L7L2FR"
+    },
+    {
+      "idx": 92,
+      "seed": "CIHIN53DLJGZ"
+    },
+    {
+      "idx": 93,
+      "seed": "XK1LRW3QEVID"
+    },
+    {
+      "idx": 94,
+      "seed": "28L3157ZT456"
+    },
+    {
+      "idx": 95,
+      "seed": "VAZ4UXOKJNXV"
+    },
+    {
+      "idx": 96,
+      "seed": "SEGBHJNUMEZQ"
+    },
+    {
+      "idx": 97,
+      "seed": "0518LJ32SBJB"
+    },
+    {
+      "idx": 98,
+      "seed": "XIC6OUEKIN1S"
+    },
+    {
+      "idx": 99,
+      "seed": "1O2LVB8ZSXBZ"
+    },
+    {
+      "idx": 100,
+      "seed": "SNQZ5VMMKONH"
+    },
+    {
+      "idx": 101,
+      "seed": "PX8YR17WS7LE"
+    },
+    {
+      "idx": 102,
+      "seed": "QI8LSZ6IQ28G"
+    },
+    {
+      "idx": 103,
+      "seed": "UZJQR0WFB5KF"
+    },
+    {
+      "idx": 104,
+      "seed": "JXWZKJT0A6NQ"
+    },
+    {
+      "idx": 105,
+      "seed": "DUUXPEW1T8WA"
+    },
+    {
+      "idx": 106,
+      "seed": "R6481ELJAJD7"
+    },
+    {
+      "idx": 107,
+      "seed": "HDPEA5FTPQQS"
+    },
+    {
+      "idx": 108,
+      "seed": "LVNF4NDXUKUW"
+    },
+    {
+      "idx": 109,
+      "seed": "SIEZBKWXMIC4"
+    },
+    {
+      "idx": 110,
+      "seed": "O1U2EVDDMFFF"
+    },
+    {
+      "idx": 111,
+      "seed": "2JNKCRKQRACC"
+    },
+    {
+      "idx": 112,
+      "seed": "4H36TWBI4ZO3"
+    },
+    {
+      "idx": 113,
+      "seed": "Z6WT71DDG0BM"
+    },
+    {
+      "idx": 114,
+      "seed": "2O6UAM7KN20D"
+    },
+    {
+      "idx": 115,
+      "seed": "4VSDP9R4W0HB"
+    },
+    {
+      "idx": 116,
+      "seed": "2Z68W7G9TX8E"
+    },
+    {
+      "idx": 117,
+      "seed": "GMZSFPODI5F7"
+    },
+    {
+      "idx": 118,
+      "seed": "KGSHUY7JO7T4"
+    },
+    {
+      "idx": 119,
+      "seed": "8LBXXZLLHXPY"
+    },
+    {
+      "idx": 120,
+      "seed": "ADCB6K0CY89D"
+    },
+    {
+      "idx": 121,
+      "seed": "XPUTALEDV4LJ"
+    },
+    {
+      "idx": 122,
+      "seed": "HOWEP88EAK62"
+    },
+    {
+      "idx": 123,
+      "seed": "RU7CWRMX1LRD"
+    },
+    {
+      "idx": 124,
+      "seed": "S4D72HDDHGF6"
+    },
+    {
+      "idx": 125,
+      "seed": "IOUM000LAYDO"
+    },
+    {
+      "idx": 126,
+      "seed": "S57N3JVKVPDA"
+    },
+    {
+      "idx": 127,
+      "seed": "Q6HUN7W4Y6SX"
+    },
+    {
+      "idx": 128,
+      "seed": "I5CW1IV1NDHN"
+    },
+    {
+      "idx": 129,
+      "seed": "GA5XA9VTT4V0"
+    },
+    {
+      "idx": 130,
+      "seed": "PLJ43CYUO7MW"
+    },
+    {
+      "idx": 131,
+      "seed": "9QSB033JO8TK"
+    },
+    {
+      "idx": 132,
+      "seed": "VWS0VMH0YC7C"
+    },
+    {
+      "idx": 133,
+      "seed": "GMWAMFWPJO6M"
+    },
+    {
+      "idx": 134,
+      "seed": "MTM0KZS02504"
+    },
+    {
+      "idx": 135,
+      "seed": "5B88EI3AX8PO"
+    },
+    {
+      "idx": 136,
+      "seed": "LY268V7X17D7"
+    },
+    {
+      "idx": 137,
+      "seed": "ZE5SFUY32RNO"
+    },
+    {
+      "idx": 138,
+      "seed": "O6P1RVPNN7IQ"
+    },
+    {
+      "idx": 139,
+      "seed": "KBVD5GY7PXU0"
+    },
+    {
+      "idx": 140,
+      "seed": "8BJHIPKOX8L8"
+    },
+    {
+      "idx": 141,
+      "seed": "1DH6JRA762PD"
+    },
+    {
+      "idx": 142,
+      "seed": "2WRH723W46XJ"
+    },
+    {
+      "idx": 143,
+      "seed": "OXEY03C136D9"
+    },
+    {
+      "idx": 144,
+      "seed": "LWANF7SFF9NL"
+    },
+    {
+      "idx": 145,
+      "seed": "8PFHLPOKIV59"
+    },
+    {
+      "idx": 146,
+      "seed": "638HBGPCSZC8"
+    },
+    {
+      "idx": 147,
+      "seed": "NAGTVRUM6BPL"
+    },
+    {
+      "idx": 148,
+      "seed": "KLDUZQJNP6SR"
+    },
+    {
+      "idx": 149,
+      "seed": "G5VO6GJ5B8NX"
+    },
+    {
+      "idx": 150,
+      "seed": "5VE7TF2CLIUL"
+    },
+    {
+      "idx": 151,
+      "seed": "7J9TFMPDR1H3"
+    },
+    {
+      "idx": 152,
+      "seed": "RB26YNS3XJAO"
+    },
+    {
+      "idx": 153,
+      "seed": "17YCFAOLZT4B"
+    },
+    {
+      "idx": 154,
+      "seed": "Q6GQEWAYGZF6"
+    },
+    {
+      "idx": 155,
+      "seed": "7Y3ECD6FE8K0"
+    },
+    {
+      "idx": 156,
+      "seed": "U6DKBRFEIMJW"
+    },
+    {
+      "idx": 157,
+      "seed": "HNUU4MRL4YKW"
+    },
+    {
+      "idx": 158,
+      "seed": "3X24GLLHRI19"
+    },
+    {
+      "idx": 159,
+      "seed": "V950BUT72PZH"
+    },
+    {
+      "idx": 160,
+      "seed": "XWV7QYFCXKSE"
+    },
+    {
+      "idx": 161,
+      "seed": "VTHWK6MV6VC8"
+    },
+    {
+      "idx": 162,
+      "seed": "DCVAPAWOFIBA"
+    },
+    {
+      "idx": 163,
+      "seed": "3CPLX1Q085Y9"
+    },
+    {
+      "idx": 164,
+      "seed": "AYI0J8QINVG5"
+    },
+    {
+      "idx": 165,
+      "seed": "I828587EH2LW"
+    },
+    {
+      "idx": 166,
+      "seed": "4PHK77Q5E94K"
+    },
+    {
+      "idx": 167,
+      "seed": "PNU21C7YC4FF"
+    },
+    {
+      "idx": 168,
+      "seed": "MBCSKL1NSEU6"
+    },
+    {
+      "idx": 169,
+      "seed": "OD0IJS0XD1IV"
+    },
+    {
+      "idx": 170,
+      "seed": "QCA1EDPN2VVG"
+    },
+    {
+      "idx": 171,
+      "seed": "HU18U73T9UTB"
+    },
+    {
+      "idx": 172,
+      "seed": "PSHSUP6K1S2P"
+    },
+    {
+      "idx": 173,
+      "seed": "DFOMQHK2I7EV"
+    },
+    {
+      "idx": 174,
+      "seed": "FQUV6GNT5CY1"
+    },
+    {
+      "idx": 175,
+      "seed": "OHOLET7WAG82"
+    },
+    {
+      "idx": 176,
+      "seed": "ONFE2UQL7FLE"
+    },
+    {
+      "idx": 177,
+      "seed": "OUSDW8IUZHB2"
+    },
+    {
+      "idx": 178,
+      "seed": "GHAX6TM8LTHC"
+    },
+    {
+      "idx": 179,
+      "seed": "GDII9FYSJ8BF"
+    },
+    {
+      "idx": 180,
+      "seed": "O2MZ20JU70I7"
+    },
+    {
+      "idx": 181,
+      "seed": "6UIVPYKPBLP3"
+    },
+    {
+      "idx": 182,
+      "seed": "I81U83EAWXZN"
+    },
+    {
+      "idx": 183,
+      "seed": "NIMSFQPHSUCE"
+    },
+    {
+      "idx": 184,
+      "seed": "S7ONL98ATHEX"
+    },
+    {
+      "idx": 185,
+      "seed": "M1BC9VZ70H2Y"
+    },
+    {
+      "idx": 186,
+      "seed": "W3LT42BAAC7D"
+    },
+    {
+      "idx": 187,
+      "seed": "1JGLVM9TZ1IL"
+    },
+    {
+      "idx": 188,
+      "seed": "G4E80BVP8IZF"
+    },
+    {
+      "idx": 189,
+      "seed": "J7DD1STP7U2W"
+    },
+    {
+      "idx": 190,
+      "seed": "QA8JTFWY7NK5"
+    },
+    {
+      "idx": 191,
+      "seed": "69ZGITF2JTYK"
+    },
+    {
+      "idx": 192,
+      "seed": "NDS9WMH7C8EQ"
+    },
+    {
+      "idx": 193,
+      "seed": "XMAY5T65EY4G"
+    },
+    {
+      "idx": 194,
+      "seed": "NE2K21DWGFL2"
+    },
+    {
+      "idx": 195,
+      "seed": "0DQLVUBX0DGY"
+    },
+    {
+      "idx": 196,
+      "seed": "YZ7XVKSCBHHT"
+    },
+    {
+      "idx": 197,
+      "seed": "J046AIV90EAV"
+    },
+    {
+      "idx": 198,
+      "seed": "Y2MZ9HRV5BXD"
+    },
+    {
+      "idx": 199,
+      "seed": "3NDTRMQ6T7WT"
+    }
+  ]
+}

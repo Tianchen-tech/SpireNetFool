@@ -1,0 +1,14 @@
+{
+  "seed": "IMHGGE1PFFUM",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.5238,
+  "boss_b_entry_pwin": 0.9944,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 21.32
+}

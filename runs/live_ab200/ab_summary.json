@@ -1,0 +1,99 @@
+{
+  "n_pairs": 200,
+  "greedy_wins": 164,
+  "beam_wins": 170,
+  "greedy_wr_pct": 82.0,
+  "beam_wr_pct": 85.0,
+  "lift_pp": 3.0,
+  "paired_se_pp": 1.5707758221392019,
+  "paired_ci95_pp": [
+    -0.0787206113928356,
+    6.078720611392836
+  ],
+  "mcnemar_p": 0.109375,
+  "rescued": 8,
+  "hurt": 2,
+  "both_win": 162,
+  "both_loss": 28,
+  "zero_override_pairs": 160,
+  "zero_override_mismatches": 6,
+  "overridden_pairs": 40,
+  "overridden_rescued": 8,
+  "overridden_hurt": 2,
+  "by_target": {
+    "act1_boss": {
+      "pairs_reached": 197,
+      "pairs_searched": 197,
+      "pairs_overridden": 15,
+      "total_overrides": 16,
+      "rescued": 2,
+      "hurt": 1,
+      "both_won_exit_hp_delta_pp": 0.20904761904761904
+    },
+    "act2_boss": {
+      "pairs_reached": 187,
+      "pairs_searched": 148,
+      "pairs_overridden": 5,
+      "total_overrides": 6,
+      "rescued": 3,
+      "hurt": 0,
+      "both_won_exit_hp_delta_pp": -0.4833516483516482
+    },
+    "boss_b": {
+      "pairs_reached": 184,
+      "pairs_searched": 57,
+      "pairs_overridden": 26,
+      "total_overrides": 41,
+      "rescued": 5,
+      "hurt": 2,
+      "both_won_exit_hp_delta_pp": 0.43413580246913586
+    }
+  },
+  "by_greedy_death_stage": {
+    "boss_b": {
+      "pairs": 17,
+      "rescued": 5,
+      "hurt": 0
+    },
+    "act1_elite": {
+      "pairs": 3,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "won": {
+      "pairs": 164,
+      "rescued": 0,
+      "hurt": 2
+    },
+    "act1_boss": {
+      "pairs": 8,
+      "rescued": 1,
+      "hurt": 0
+    },
+    "act2_boss": {
+      "pairs": 4,
+      "rescued": 2,
+      "hurt": 0
+    },
+    "act2_elite": {
+      "pairs": 3,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "boss_a": {
+      "pairs": 1,
+      "rescued": 0,
+      "hurt": 0
+    }
+  },
+  "timing": {
+    "mean_greedy_s": 30.846440500000003,
+    "mean_beam_s": 67.98006900000001,
+    "mean_beam_overhead_s": 37.133628500000015,
+    "mean_beam_s_per_search": 2.20220394698934,
+    "total_searches": 3471,
+    "total_overrides": 63,
+    "total_aborts": 0,
+    "total_prefix_aborts": 0
+  }
+}

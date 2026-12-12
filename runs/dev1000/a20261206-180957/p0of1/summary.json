@@ -1,0 +1,82 @@
+{
+ "info": {
+  "checkpoint": "../checkpoints/FOOL-s44fr4-h15-v255133-ema.pt",
+  "version": 255133,
+  "mode": "greedy",
+  "weights": "ema",
+  "habit": "baseline",
+  "commit_select": true,
+  "commit_select_trained": true,
+  "removal_rule": "configs/removal-ratings.json",
+  "removal_rule_trained": true,
+  "rules_mode": "free",
+  "rules_mode_trained": "free",
+  "mask_reward_relic_before_card": true,
+  "mask_reward_relic_before_card_trained": true,
+  "mask_dominated_potion_discard": true,
+  "mask_dominated_potion_discard_trained": true,
+  "reset_flags": 134216475,
+  "log_offers": true,
+  "act3_door_telemetry": true,
+  "plan_select": "off",
+  "plan_slots": 1,
+  "plan_hysteresis": 0.04,
+  "plan_min_floor_gap": 0,
+  "plan_eval_shop": false,
+  "plan_fixed": 0,
+  "plan_commit": false,
+  "plans_file": "configs/fool_ban_melody_v01140.json",
+  "plan_commit_deck_cap": 0
+ },
+ "panel": "FOOL-a10-dev1000-a20261206-180957-p0of1",
+ "result": "/content/runs/dev1000/a20261206-180957/p0of1/FOOL-a10-dev1000-a20261206-180957-p0of1/v255133-baseline.json",
+ "summary": {
+  "FOOL|A10": {
+   "n": 1000,
+   "wins": 834,
+   "win_rate": 0.834,
+   "lo": 0.8096691971416365,
+   "hi": 0.8557745281859066,
+   "lower_one_sided": 0.8137502009830053,
+   "failures": {},
+   "mean_floor": 46.766
+  },
+  "all": {
+   "n": 1000,
+   "wins": 834,
+   "win_rate": 0.834,
+   "lo": 0.8096691971416365,
+   "hi": 0.8557745281859066,
+   "lower_one_sided": 0.8137502009830053,
+   "failures": {},
+   "mean_floor": 46.766
+  }
+ },
+ "partial": false,
+ "games": 1000,
+ "gamelogs_kept": 0,
+ "seconds": 5828.31344156,
+ "decisions": 754193,
+ "games_at_cap": 0,
+ "rules": {
+  "removal_prompts": 3363,
+  "removal_rule": 3245,
+  "removal_other": 118,
+  "removal_cancel": 0,
+  "removal_fewer": 0
+ },
+ "plan_eval": {
+  "eval_screens": 0,
+  "eval_forward_calls": 0,
+  "card_reward_screens": 0,
+  "card_reward_any_plan_beats_free_004": 0,
+  "card_reward_any_plan_beats_free_004_share": null,
+  "plan_beats_free_004_by_plan": {
+   "1": 0
+  },
+  "plan_commit": false,
+  "plan_ban_screens": 0,
+  "plan_ban_actions_masked": 0,
+  "plan_ban_capacity_hits": 0
+ }
+}

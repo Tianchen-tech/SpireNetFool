@@ -1,0 +1,88 @@
+{
+  "idx": 98,
+  "seed": "XIC6OUEKIN1S",
+  "targets": [
+    "act1_boss",
+    "act2_boss",
+    "boss_b"
+  ],
+  "greedy": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Event",
+    "death_stage": "won",
+    "decisions": 825,
+    "seconds": 33.633,
+    "target_entry_hp": {
+      "act1_boss": 0.8442,
+      "act2_boss": 0.8701,
+      "boss_b": 1.0
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.0649,
+      "act2_boss": 0.4935,
+      "boss_b": 1.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    }
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Event",
+    "death_stage": "won",
+    "decisions": 786,
+    "seconds": 60.6533,
+    "target_entry_hp": {
+      "act1_boss": 0.8442,
+      "act2_boss": 0.7273,
+      "boss_b": 1.0
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.2857,
+      "act2_boss": 0.3377,
+      "boss_b": 0.8442
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    },
+    "turns_searched": 13,
+    "searches_by_target": {
+      "act1_boss": 8,
+      "act2_boss": 5
+    },
+    "overrides_count": 1,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 29.9452,
+    "overrides": [
+      {
+        "target": "act1_boss",
+        "turn": 6,
+        "search_idx": 1,
+        "step": 193,
+        "cur_pwin": 0.63068,
+        "dpwin": 0.09405,
+        "dval": 0.10935,
+        "greedy_leaf_pwin": 0.52772,
+        "beam_leaf_pwin": 0.62178,
+        "beam_seq_len": 1,
+        "greedy_seq_len": 4,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 2.2872
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

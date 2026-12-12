@@ -1,0 +1,105 @@
+{
+  "idx": 189,
+  "seed": "J7DD1STP7U2W",
+  "targets": [
+    "act1_boss",
+    "act2_boss",
+    "boss_b"
+  ],
+  "greedy": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 940,
+    "seconds": 37.0861,
+    "target_entry_hp": {
+      "act1_boss": 0.9024,
+      "act2_boss": 0.6098,
+      "boss_b": 0.0652
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.439,
+      "act2_boss": 0.0488,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    }
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 946,
+    "seconds": 133.3409,
+    "target_entry_hp": {
+      "act1_boss": 0.9024,
+      "act2_boss": 0.6098,
+      "boss_b": 0.0652
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.439,
+      "act2_boss": 0.0488,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    },
+    "turns_searched": 36,
+    "searches_by_target": {
+      "act1_boss": 15,
+      "act2_boss": 17,
+      "boss_b": 4
+    },
+    "overrides_count": 2,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 93.8877,
+    "overrides": [
+      {
+        "target": "boss_b",
+        "turn": 1,
+        "search_idx": 1,
+        "step": 893,
+        "cur_pwin": 0.25534,
+        "dpwin": 0.22405,
+        "dval": 0.21685,
+        "greedy_leaf_pwin": 0.08587,
+        "beam_leaf_pwin": 0.30992,
+        "beam_seq_len": 8,
+        "greedy_seq_len": 12,
+        "first_diff_idx": 1,
+        "best_stop_reason": "stoch:potion_generated",
+        "beam_s": 5.3601
+      },
+      {
+        "target": "boss_b",
+        "turn": 4,
+        "search_idx": 1,
+        "step": 932,
+        "cur_pwin": 0.68342,
+        "dpwin": 0.17586,
+        "dval": 0.19514,
+        "greedy_leaf_pwin": 0.73146,
+        "beam_leaf_pwin": 0.90732,
+        "beam_seq_len": 6,
+        "greedy_seq_len": 4,
+        "first_diff_idx": 0,
+        "best_stop_reason": "end_turn",
+        "beam_s": 2.7533
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

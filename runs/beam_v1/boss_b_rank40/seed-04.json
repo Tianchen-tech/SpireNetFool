@@ -1,0 +1,14 @@
+{
+  "seed": "YXH5274LX1K3",
+  "stratum": "loss",
+  "dev1000_win": false,
+  "greedy_win": false,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.0649,
+  "boss_b_entry_pwin": 0.0256,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 36.73
+}

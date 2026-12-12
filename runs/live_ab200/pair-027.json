@@ -1,0 +1,99 @@
+{
+  "idx": 27,
+  "seed": "7U0O2HHREWJ1",
+  "targets": [
+    "act1_boss",
+    "act2_boss",
+    "boss_b"
+  ],
+  "greedy": {
+    "win": false,
+    "act": 1,
+    "floor": 17,
+    "bosses_won": 0,
+    "room": "Boss",
+    "death_stage": "act1_boss",
+    "decisions": 314,
+    "seconds": 14.3308,
+    "target_entry_hp": {
+      "act1_boss": 0.7532
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.0
+    },
+    "target_won": {
+      "act1_boss": false
+    }
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 1013,
+    "seconds": 103.778,
+    "target_entry_hp": {
+      "act1_boss": 0.7532,
+      "act2_boss": 1.0,
+      "boss_b": 0.5584
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.1558,
+      "act2_boss": 0.1818,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    },
+    "turns_searched": 31,
+    "searches_by_target": {
+      "act1_boss": 8,
+      "act2_boss": 13,
+      "boss_b": 10
+    },
+    "overrides_count": 2,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 65.7205,
+    "overrides": [
+      {
+        "target": "act1_boss",
+        "turn": 6,
+        "search_idx": 1,
+        "step": 263,
+        "cur_pwin": 0.77458,
+        "dpwin": 0.06084,
+        "dval": 0.07398,
+        "greedy_leaf_pwin": 0.73278,
+        "beam_leaf_pwin": 0.79362,
+        "beam_seq_len": 1,
+        "greedy_seq_len": 4,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 2.2764
+      },
+      {
+        "target": "boss_b",
+        "turn": 17,
+        "search_idx": 1,
+        "step": 1009,
+        "cur_pwin": 0.95397,
+        "dpwin": 0.27315,
+        "dval": 0.30242,
+        "greedy_leaf_pwin": 0.72282,
+        "beam_leaf_pwin": 0.99597,
+        "beam_seq_len": 2,
+        "greedy_seq_len": 4,
+        "first_diff_idx": 0,
+        "best_stop_reason": "end_turn",
+        "beam_s": 1.3977
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

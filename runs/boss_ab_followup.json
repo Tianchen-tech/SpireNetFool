@@ -1,0 +1,148 @@
+{
+  "paired": {
+    "n": 200,
+    "wins_off": 183,
+    "wins_on": 181,
+    "rescued": 6,
+    "hurt": 8,
+    "both_lost": 11,
+    "mcnemar_exact": 0.79052734375,
+    "paired_lift_pp": -1.0,
+    "paired_normal95_pp": [
+      -4.673399148817436,
+      2.6733991488174356
+    ],
+    "original_losses_searched": 17,
+    "original_losses_with_action_changed": 13,
+    "full_at_double_boss_entry_among_original_losses": 11,
+    "first_boss_exit_hp_off": {
+      "75–100%": {
+        "n": 100,
+        "lost": 2
+      },
+      "<50%": {
+        "n": 40,
+        "lost": 11
+      },
+      "50–<75%": {
+        "n": 57,
+        "lost": 1
+      }
+    },
+    "boss_orders": {
+      "AEONGLASS_BOSS → QUEEN_BOSS": {
+        "n": 30,
+        "off_loss": 3,
+        "on_loss": 3,
+        "rescued": 1,
+        "hurt": 1,
+        "hurt_at_first": 1
+      },
+      "QUEEN_BOSS → TEST_SUBJECT_BOSS": {
+        "n": 33,
+        "off_loss": 1,
+        "on_loss": 5,
+        "rescued": 0,
+        "hurt": 4,
+        "hurt_at_first": 2
+      },
+      "TEST_SUBJECT_BOSS → AEONGLASS_BOSS": {
+        "n": 42,
+        "off_loss": 5,
+        "on_loss": 4,
+        "rescued": 2,
+        "hurt": 1,
+        "hurt_at_first": 0
+      },
+      "QUEEN_BOSS → AEONGLASS_BOSS": {
+        "n": 32,
+        "off_loss": 3,
+        "on_loss": 2,
+        "rescued": 1,
+        "hurt": 0,
+        "hurt_at_first": 0
+      },
+      "AEONGLASS_BOSS → TEST_SUBJECT_BOSS": {
+        "n": 33,
+        "off_loss": 3,
+        "on_loss": 2,
+        "rescued": 2,
+        "hurt": 1,
+        "hurt_at_first": 0
+      },
+      "TEST_SUBJECT_BOSS → QUEEN_BOSS": {
+        "n": 30,
+        "off_loss": 2,
+        "on_loss": 3,
+        "rescued": 0,
+        "hurt": 1,
+        "hurt_at_first": 0
+      }
+    },
+    "searched_decisions": 2275,
+    "changed_actions": 52
+  },
+  "overlapping_seeds": 0,
+  "dev_final_entry_hp": {
+    "<50%": {
+      "n": 102,
+      "lost": 35
+    },
+    "75–100%": {
+      "n": 546,
+      "lost": 11
+    },
+    "50–<75%": {
+      "n": 253,
+      "lost": 21
+    }
+  },
+  "dev_door_prediction": {
+    "hp": {
+      "oof_auc": 0.56,
+      "oof_brier": 0.0797
+    },
+    "deck": {
+      "oof_auc": 0.511,
+      "oof_brier": 0.0873
+    },
+    "hp_and_deck": {
+      "oof_auc": 0.547,
+      "oof_brier": 0.0854
+    }
+  },
+  "dev_final_prediction": {
+    "hp": {
+      "oof_auc": 0.84,
+      "oof_brier": 0.0521
+    },
+    "deck": {
+      "oof_auc": 0.581,
+      "oof_brier": 0.0712
+    },
+    "hp_and_deck": {
+      "oof_auc": 0.827,
+      "oof_brier": 0.0524
+    }
+  },
+  "dev_first_reward_from_floor": {
+    "42": {
+      "runs": 917,
+      "run_losses": 84,
+      "no_pick_recorded": 309,
+      "no_pick_losses": 29
+    },
+    "44": {
+      "runs": 896,
+      "run_losses": 80,
+      "no_pick_recorded": 304,
+      "no_pick_losses": 36
+    },
+    "46": {
+      "runs": 551,
+      "run_losses": 51,
+      "no_pick_recorded": 188,
+      "no_pick_losses": 20
+    }
+  }
+}

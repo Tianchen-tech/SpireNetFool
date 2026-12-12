@@ -1,0 +1,708 @@
+{
+  "args": {
+    "data": [
+      "/content/runs/distill_trial"
+    ],
+    "out": "/content/runs/distill_trial/finetune_cv4_all_lr1e-5",
+    "checkpoint": "../checkpoints/FOOL-s44fr4-h15-v255133-ema.pt",
+    "host_config": "configs/hosts/colab_search.toml",
+    "eval_only": null,
+    "scope": "all",
+    "steps": 300,
+    "warmup": 20,
+    "lr": 1e-05,
+    "batch_corr": 32,
+    "batch_keep": 64,
+    "keep_coef": 1.0,
+    "value_coef": 1.0,
+    "target_cap": 0.6,
+    "min_gain": 0.05,
+    "first_diff_only": false,
+    "holdout": 0.2,
+    "fold": "4/5",
+    "eval_every": 100,
+    "eval_batch": 128,
+    "seed": 0,
+    "device": "cuda"
+  },
+  "data": {
+    "games": 100,
+    "held_games": 20,
+    "records": {
+      "train": {
+        "corrections": 24,
+        "agreements": 1999,
+        "anchors": 1203
+      },
+      "held": {
+        "corrections": 7,
+        "agreements": 715,
+        "anchors": 273
+      }
+    },
+    "train_corrections_used": 24,
+    "train_keep_used": 3202
+  },
+  "checks": {
+    "records": 4221,
+    "base_reproduces_choice": 0.9914712153518124,
+    "base_differs_from_record": 36,
+    "legal_mismatch": 0,
+    "illegal_targets": 0
+  },
+  "before": {
+    "train": {
+      "corrections": {
+        "n": 24,
+        "hit": 0,
+        "hit_rate": 0.0,
+        "p_target_mean": 0.06830171401132772,
+        "first_diff": {
+          "n": 13,
+          "hit": 0
+        },
+        "by_target": {
+          "act1_boss": {
+            "hit": 0,
+            "n": 2
+          },
+          "act1_elite": {
+            "hit": 0,
+            "n": 3
+          },
+          "act2_elite": {
+            "hit": 0,
+            "n": 4
+          },
+          "boss_a": {
+            "hit": 0,
+            "n": 6
+          },
+          "boss_b": {
+            "hit": 0,
+            "n": 9
+          }
+        }
+      },
+      "keep": {
+        "n": 3202,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "kl_mean": 0.0,
+        "dpwin_abs_mean": 0.0,
+        "dpwin_abs_max": 0.0,
+        "by_kind": {
+          "agreements": {
+            "n": 1999,
+            "flips": 0
+          },
+          "anchors": {
+            "n": 1203,
+            "flips": 0
+          }
+        },
+        "flipped_base_p_median": null
+      }
+    },
+    "held": {
+      "corrections": {
+        "n": 7,
+        "hit": 0,
+        "hit_rate": 0.0,
+        "p_target_mean": 0.06447840042090394,
+        "first_diff": {
+          "n": 5,
+          "hit": 0
+        },
+        "by_target": {
+          "act2_boss": {
+            "hit": 0,
+            "n": 2
+          },
+          "act3_elite": {
+            "hit": 0,
+            "n": 1
+          },
+          "boss_a": {
+            "hit": 0,
+            "n": 1
+          },
+          "boss_b": {
+            "hit": 0,
+            "n": 3
+          }
+        }
+      },
+      "keep": {
+        "n": 988,
+        "flips": 0,
+        "flip_rate": 0.0,
+        "kl_mean": 0.0,
+        "dpwin_abs_mean": 0.0,
+        "dpwin_abs_max": 0.0,
+        "by_kind": {
+          "agreements": {
+            "n": 715,
+            "flips": 0
+          },
+          "anchors": {
+            "n": 273,
+            "flips": 0
+          }
+        },
+        "flipped_base_p_median": null
+      }
+    }
+  },
+  "after": {
+    "train": {
+      "corrections": {
+        "n": 24,
+        "hit": 24,
+        "hit_rate": 1.0,
+        "p_target_mean": 0.8310678756922689,
+        "first_diff": {
+          "n": 13,
+          "hit": 13
+        },
+        "by_target": {
+          "act1_boss": {
+            "hit": 2,
+            "n": 2
+          },
+          "act1_elite": {
+            "hit": 3,
+            "n": 3
+          },
+          "act2_elite": {
+            "hit": 4,
+            "n": 4
+          },
+          "boss_a": {
+            "hit": 6,
+            "n": 6
+          },
+          "boss_b": {
+            "hit": 9,
+            "n": 9
+          }
+        }
+      },
+      "keep": {
+        "n": 3202,
+        "flips": 98,
+        "flip_rate": 0.030605871330418487,
+        "kl_mean": 0.004382989158873963,
+        "dpwin_abs_mean": 0.002410115998451778,
+        "dpwin_abs_max": 0.07483288442614847,
+        "by_kind": {
+          "agreements": {
+            "n": 1999,
+            "flips": 65
+          },
+          "anchors": {
+            "n": 1203,
+            "flips": 33
+          }
+        },
+        "flipped_base_p_median": 0.33416173601687477
+      }
+    },
+    "held": {
+      "corrections": {
+        "n": 7,
+        "hit": 0,
+        "hit_rate": 0.0,
+        "p_target_mean": 0.08584836193728089,
+        "first_diff": {
+          "n": 5,
+          "hit": 0
+        },
+        "by_target": {
+          "act2_boss": {
+            "hit": 0,
+            "n": 2
+          },
+          "act3_elite": {
+            "hit": 0,
+            "n": 1
+          },
+          "boss_a": {
+            "hit": 0,
+            "n": 1
+          },
+          "boss_b": {
+            "hit": 0,
+            "n": 3
+          }
+        }
+      },
+      "keep": {
+        "n": 988,
+        "flips": 29,
+        "flip_rate": 0.029352226720647773,
+        "kl_mean": 0.005328028041808425,
+        "dpwin_abs_mean": 0.0038680681939561768,
+        "dpwin_abs_max": 0.049277453676009386,
+        "by_kind": {
+          "agreements": {
+            "n": 715,
+            "flips": 23
+          },
+          "anchors": {
+            "n": 273,
+            "flips": 6
+          }
+        },
+        "flipped_base_p_median": 0.3451126966723494
+      }
+    }
+  },
+  "curve": [
+    {
+      "step": 0,
+      "train": {
+        "corrections": {
+          "n": 24,
+          "hit": 0,
+          "hit_rate": 0.0,
+          "p_target_mean": 0.06830171401132772,
+          "first_diff": {
+            "n": 13,
+            "hit": 0
+          },
+          "by_target": {
+            "act1_boss": {
+              "hit": 0,
+              "n": 2
+            },
+            "act1_elite": {
+              "hit": 0,
+              "n": 3
+            },
+            "act2_elite": {
+              "hit": 0,
+              "n": 4
+            },
+            "boss_a": {
+              "hit": 0,
+              "n": 6
+            },
+            "boss_b": {
+              "hit": 0,
+              "n": 9
+            }
+          }
+        },
+        "keep": {
+          "n": 3202,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "kl_mean": 0.0,
+          "dpwin_abs_mean": 0.0,
+          "dpwin_abs_max": 0.0,
+          "by_kind": {
+            "agreements": {
+              "n": 1999,
+              "flips": 0
+            },
+            "anchors": {
+              "n": 1203,
+              "flips": 0
+            }
+          },
+          "flipped_base_p_median": null
+        }
+      },
+      "held": {
+        "corrections": {
+          "n": 7,
+          "hit": 0,
+          "hit_rate": 0.0,
+          "p_target_mean": 0.06447840042090394,
+          "first_diff": {
+            "n": 5,
+            "hit": 0
+          },
+          "by_target": {
+            "act2_boss": {
+              "hit": 0,
+              "n": 2
+            },
+            "act3_elite": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_a": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_b": {
+              "hit": 0,
+              "n": 3
+            }
+          }
+        },
+        "keep": {
+          "n": 988,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "kl_mean": 0.0,
+          "dpwin_abs_mean": 0.0,
+          "dpwin_abs_max": 0.0,
+          "by_kind": {
+            "agreements": {
+              "n": 715,
+              "flips": 0
+            },
+            "anchors": {
+              "n": 273,
+              "flips": 0
+            }
+          },
+          "flipped_base_p_median": null
+        }
+      }
+    },
+    {
+      "step": 100,
+      "train": {
+        "corrections": {
+          "n": 24,
+          "hit": 24,
+          "hit_rate": 1.0,
+          "p_target_mean": 0.8471047858163266,
+          "first_diff": {
+            "n": 13,
+            "hit": 13
+          },
+          "by_target": {
+            "act1_boss": {
+              "hit": 2,
+              "n": 2
+            },
+            "act1_elite": {
+              "hit": 3,
+              "n": 3
+            },
+            "act2_elite": {
+              "hit": 4,
+              "n": 4
+            },
+            "boss_a": {
+              "hit": 6,
+              "n": 6
+            },
+            "boss_b": {
+              "hit": 9,
+              "n": 9
+            }
+          }
+        },
+        "keep": {
+          "n": 3202,
+          "flips": 134,
+          "flip_rate": 0.04184884447220487,
+          "kl_mean": 0.012083304691890473,
+          "dpwin_abs_mean": 0.003719464600529145,
+          "dpwin_abs_max": 0.08696472934305631,
+          "by_kind": {
+            "agreements": {
+              "n": 1999,
+              "flips": 84
+            },
+            "anchors": {
+              "n": 1203,
+              "flips": 50
+            }
+          },
+          "flipped_base_p_median": 0.3413407528882434
+        }
+      },
+      "held": {
+        "corrections": {
+          "n": 7,
+          "hit": 0,
+          "hit_rate": 0.0,
+          "p_target_mean": 0.10355637273607307,
+          "first_diff": {
+            "n": 5,
+            "hit": 0
+          },
+          "by_target": {
+            "act2_boss": {
+              "hit": 0,
+              "n": 2
+            },
+            "act3_elite": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_a": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_b": {
+              "hit": 0,
+              "n": 3
+            }
+          }
+        },
+        "keep": {
+          "n": 988,
+          "flips": 37,
+          "flip_rate": 0.03744939271255061,
+          "kl_mean": 0.013238421231744586,
+          "dpwin_abs_mean": 0.005343773953003411,
+          "dpwin_abs_max": 0.05729573001837518,
+          "by_kind": {
+            "agreements": {
+              "n": 715,
+              "flips": 25
+            },
+            "anchors": {
+              "n": 273,
+              "flips": 12
+            }
+          },
+          "flipped_base_p_median": 0.40153701471372194
+        }
+      },
+      "train_loss": {
+        "loss": 0.8862542324559763,
+        "ce": 0.8546091539785265,
+        "kl": 0.026616400576676823,
+        "value": 0.0050286674772360125,
+        "active": 0.2996875,
+        "grad_norm": 12.1959558147192
+      }
+    },
+    {
+      "step": 200,
+      "train": {
+        "corrections": {
+          "n": 24,
+          "hit": 24,
+          "hit_rate": 1.0,
+          "p_target_mean": 0.8321224333582528,
+          "first_diff": {
+            "n": 13,
+            "hit": 13
+          },
+          "by_target": {
+            "act1_boss": {
+              "hit": 2,
+              "n": 2
+            },
+            "act1_elite": {
+              "hit": 3,
+              "n": 3
+            },
+            "act2_elite": {
+              "hit": 4,
+              "n": 4
+            },
+            "boss_a": {
+              "hit": 6,
+              "n": 6
+            },
+            "boss_b": {
+              "hit": 9,
+              "n": 9
+            }
+          }
+        },
+        "keep": {
+          "n": 3202,
+          "flips": 106,
+          "flip_rate": 0.03310430980637102,
+          "kl_mean": 0.005210673471295286,
+          "dpwin_abs_mean": 0.0026332283548443952,
+          "dpwin_abs_max": 0.07185087616216142,
+          "by_kind": {
+            "agreements": {
+              "n": 1999,
+              "flips": 61
+            },
+            "anchors": {
+              "n": 1203,
+              "flips": 45
+            }
+          },
+          "flipped_base_p_median": 0.32538321999054476
+        }
+      },
+      "held": {
+        "corrections": {
+          "n": 7,
+          "hit": 0,
+          "hit_rate": 0.0,
+          "p_target_mean": 0.08431760694647684,
+          "first_diff": {
+            "n": 5,
+            "hit": 0
+          },
+          "by_target": {
+            "act2_boss": {
+              "hit": 0,
+              "n": 2
+            },
+            "act3_elite": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_a": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_b": {
+              "hit": 0,
+              "n": 3
+            }
+          }
+        },
+        "keep": {
+          "n": 988,
+          "flips": 33,
+          "flip_rate": 0.03340080971659919,
+          "kl_mean": 0.0067012829028155274,
+          "dpwin_abs_mean": 0.00360699408592655,
+          "dpwin_abs_max": 0.04259982101031573,
+          "by_kind": {
+            "agreements": {
+              "n": 715,
+              "flips": 25
+            },
+            "anchors": {
+              "n": 273,
+              "flips": 8
+            }
+          },
+          "flipped_base_p_median": 0.34103395252411356
+        }
+      },
+      "train_loss": {
+        "loss": 0.01133780081756413,
+        "ce": 0.0023309298045933245,
+        "kl": 0.007479085887316614,
+        "value": 0.001527785066573415,
+        "active": 0.00375,
+        "grad_norm": 1.8461986607313157
+      }
+    },
+    {
+      "step": 300,
+      "train": {
+        "corrections": {
+          "n": 24,
+          "hit": 24,
+          "hit_rate": 1.0,
+          "p_target_mean": 0.8310678756922689,
+          "first_diff": {
+            "n": 13,
+            "hit": 13
+          },
+          "by_target": {
+            "act1_boss": {
+              "hit": 2,
+              "n": 2
+            },
+            "act1_elite": {
+              "hit": 3,
+              "n": 3
+            },
+            "act2_elite": {
+              "hit": 4,
+              "n": 4
+            },
+            "boss_a": {
+              "hit": 6,
+              "n": 6
+            },
+            "boss_b": {
+              "hit": 9,
+              "n": 9
+            }
+          }
+        },
+        "keep": {
+          "n": 3202,
+          "flips": 98,
+          "flip_rate": 0.030605871330418487,
+          "kl_mean": 0.004382989158873963,
+          "dpwin_abs_mean": 0.002410115998451778,
+          "dpwin_abs_max": 0.07483288442614847,
+          "by_kind": {
+            "agreements": {
+              "n": 1999,
+              "flips": 65
+            },
+            "anchors": {
+              "n": 1203,
+              "flips": 33
+            }
+          },
+          "flipped_base_p_median": 0.33416173601687477
+        }
+      },
+      "held": {
+        "corrections": {
+          "n": 7,
+          "hit": 0,
+          "hit_rate": 0.0,
+          "p_target_mean": 0.08584836193728089,
+          "first_diff": {
+            "n": 5,
+            "hit": 0
+          },
+          "by_target": {
+            "act2_boss": {
+              "hit": 0,
+              "n": 2
+            },
+            "act3_elite": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_a": {
+              "hit": 0,
+              "n": 1
+            },
+            "boss_b": {
+              "hit": 0,
+              "n": 3
+            }
+          }
+        },
+        "keep": {
+          "n": 988,
+          "flips": 29,
+          "flip_rate": 0.029352226720647773,
+          "kl_mean": 0.005328028041808425,
+          "dpwin_abs_mean": 0.0038680681939561768,
+          "dpwin_abs_max": 0.049277453676009386,
+          "by_kind": {
+            "agreements": {
+              "n": 715,
+              "flips": 23
+            },
+            "anchors": {
+              "n": 273,
+              "flips": 6
+            }
+          },
+          "flipped_base_p_median": 0.3451126966723494
+        }
+      },
+      "train_loss": {
+        "loss": 0.007645744071342051,
+        "ce": 0.001077824905514717,
+        "kl": 0.0053159360901918265,
+        "value": 0.001251983082620427,
+        "active": 0.0028125,
+        "grad_norm": 1.608474914431572
+      }
+    }
+  ],
+  "seconds": 229.7
+}

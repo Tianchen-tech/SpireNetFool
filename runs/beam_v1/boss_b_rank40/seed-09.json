@@ -1,0 +1,39 @@
+{
+  "seed": "N09US61QJS2T",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.3579,
+  "boss_b_entry_pwin": 0.956,
+  "turns_searched": 1,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [
+    {
+      "turn": 1,
+      "step": 862,
+      "cur_pwin": 0.9592,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 10,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.93438,
+      "beam_leaf_pwin": 0.93438,
+      "dpwin": 0.0,
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3439,
+      "beam_leaf_hp": 0.3439,
+      "beam_s": 5.972
+    }
+  ],
+  "seconds": 43.17
+}

@@ -1,0 +1,89 @@
+{
+  "idx": 17,
+  "seed": "U65GK0VKQ55M",
+  "targets": [
+    "act1_boss",
+    "act2_boss",
+    "boss_b"
+  ],
+  "greedy": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 787,
+    "seconds": 30.2148,
+    "target_entry_hp": {
+      "act1_boss": 0.4805,
+      "act2_boss": 0.7143,
+      "boss_b": 0.2078
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.2987,
+      "act2_boss": 0.2597,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    }
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 787,
+    "seconds": 81.1073,
+    "target_entry_hp": {
+      "act1_boss": 0.4805,
+      "act2_boss": 0.7143,
+      "boss_b": 0.2078
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.2987,
+      "act2_boss": 0.2597,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    },
+    "turns_searched": 26,
+    "searches_by_target": {
+      "act1_boss": 12,
+      "act2_boss": 8,
+      "boss_b": 6
+    },
+    "overrides_count": 1,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 52.278,
+    "overrides": [
+      {
+        "target": "boss_b",
+        "turn": 4,
+        "search_idx": 1,
+        "step": 766,
+        "cur_pwin": 0.84897,
+        "dpwin": 0.20426,
+        "dval": 0.2228,
+        "greedy_leaf_pwin": 0.73545,
+        "beam_leaf_pwin": 0.93971,
+        "beam_seq_len": 3,
+        "greedy_seq_len": 7,
+        "first_diff_idx": 1,
+        "best_stop_reason": "end_turn",
+        "beam_s": 2.1322
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

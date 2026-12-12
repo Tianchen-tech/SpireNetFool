@@ -1,0 +1,538 @@
+{
+  "n_traces": 300,
+  "n_losses_actual": 165,
+  "parity_vs_dev1000": {
+    "exact_match": 299,
+    "flipped_loss_to_win": 1
+  },
+  "calibration_weighted": {
+    "act1_boss_door": {
+      "n": 289,
+      "mean_pwin": 0.7811,
+      "true_wr": 0.8443,
+      "bias_pwin_minus_wr": -0.0632,
+      "brier": 0.1204,
+      "ece": 0.0757,
+      "auc": 0.7518
+    },
+    "act1_start": {
+      "n": 300,
+      "mean_pwin": 0.7423,
+      "true_wr": 0.835,
+      "bias_pwin_minus_wr": -0.0927,
+      "brier": 0.1452,
+      "ece": 0.0927,
+      "auc": 0.5908
+    },
+    "act2_boss_door": {
+      "n": 236,
+      "mean_pwin": 0.8382,
+      "true_wr": 0.8921,
+      "bias_pwin_minus_wr": -0.0539,
+      "brier": 0.0831,
+      "ece": 0.0552,
+      "auc": 0.8396
+    },
+    "act2_start": {
+      "n": 250,
+      "mean_pwin": 0.8091,
+      "true_wr": 0.8789,
+      "bias_pwin_minus_wr": -0.0699,
+      "brier": 0.1053,
+      "ece": 0.0714,
+      "auc": 0.7265
+    },
+    "act3_boss_a_door": {
+      "n": 216,
+      "mean_pwin": 0.8877,
+      "true_wr": 0.9116,
+      "bias_pwin_minus_wr": -0.0238,
+      "brier": 0.0583,
+      "ece": 0.0415,
+      "auc": 0.9301
+    },
+    "act3_boss_b_door": {
+      "n": 201,
+      "mean_pwin": 0.9301,
+      "true_wr": 0.9267,
+      "bias_pwin_minus_wr": 0.0033,
+      "brier": 0.0307,
+      "ece": 0.0173,
+      "auc": 0.9699
+    },
+    "act3_start": {
+      "n": 221,
+      "mean_pwin": 0.8636,
+      "true_wr": 0.9066,
+      "bias_pwin_minus_wr": -0.043,
+      "brier": 0.0709,
+      "ece": 0.0554,
+      "auc": 0.8572
+    },
+    "kind:BUNDLE": {
+      "n": 3,
+      "mean_pwin": 0.6997,
+      "true_wr": 0.0,
+      "bias_pwin_minus_wr": 0.6997,
+      "brier": 0.49,
+      "ece": 0.6997,
+      "auc": null
+    },
+    "kind:CARD_REWARD": {
+      "n": 7669,
+      "mean_pwin": 0.8231,
+      "true_wr": 0.88,
+      "bias_pwin_minus_wr": -0.0569,
+      "brier": 0.0945,
+      "ece": 0.057,
+      "auc": 0.8106
+    },
+    "kind:CARD_SELECT": {
+      "n": 4981,
+      "mean_pwin": 0.848,
+      "true_wr": 0.8956,
+      "bias_pwin_minus_wr": -0.0476,
+      "brier": 0.0797,
+      "ece": 0.0524,
+      "auc": 0.837
+    },
+    "kind:COMBAT": {
+      "n": 27308,
+      "mean_pwin": 0.831,
+      "true_wr": 0.876,
+      "bias_pwin_minus_wr": -0.045,
+      "brier": 0.0884,
+      "ece": 0.0454,
+      "auc": 0.844
+    },
+    "kind:CRYSTAL": {
+      "n": 117,
+      "mean_pwin": 0.823,
+      "true_wr": 0.8676,
+      "bias_pwin_minus_wr": -0.0446,
+      "brier": 0.1027,
+      "ece": 0.0694,
+      "auc": 0.8192
+    },
+    "kind:EVENT": {
+      "n": 5348,
+      "mean_pwin": 0.8257,
+      "true_wr": 0.8863,
+      "bias_pwin_minus_wr": -0.0606,
+      "brier": 0.093,
+      "ece": 0.0607,
+      "auc": 0.7974
+    },
+    "kind:MAP": {
+      "n": 11355,
+      "mean_pwin": 0.8248,
+      "true_wr": 0.8796,
+      "bias_pwin_minus_wr": -0.0547,
+      "brier": 0.0932,
+      "ece": 0.0549,
+      "auc": 0.8119
+    },
+    "kind:REST": {
+      "n": 4383,
+      "mean_pwin": 0.8266,
+      "true_wr": 0.8802,
+      "bias_pwin_minus_wr": -0.0536,
+      "brier": 0.091,
+      "ece": 0.0538,
+      "auc": 0.8225
+    },
+    "kind:REWARD": {
+      "n": 17903,
+      "mean_pwin": 0.8277,
+      "true_wr": 0.8818,
+      "bias_pwin_minus_wr": -0.0541,
+      "brier": 0.0926,
+      "ece": 0.0543,
+      "auc": 0.8137
+    },
+    "kind:SHOP": {
+      "n": 3099,
+      "mean_pwin": 0.8395,
+      "true_wr": 0.881,
+      "bias_pwin_minus_wr": -0.0415,
+      "brier": 0.0866,
+      "ece": 0.0469,
+      "auc": 0.8422
+    },
+    "kind:TREASURE": {
+      "n": 2409,
+      "mean_pwin": 0.8305,
+      "true_wr": 0.8839,
+      "bias_pwin_minus_wr": -0.0534,
+      "brier": 0.0884,
+      "ece": 0.0537,
+      "auc": 0.8225
+    }
+  },
+  "loss_mean_dpwin_by_stage": {
+    "act3_boss_b": -0.1877,
+    "act2_preboss": -0.128,
+    "act1_preboss": -0.1165,
+    "act1_boss": -0.1125,
+    "act3_boss_a": -0.0762,
+    "act3_preboss": -0.0724,
+    "act2_boss": -0.0406
+  },
+  "loss_mean_dpwin_by_kind": {
+    "COMBAT": -0.6534,
+    "MAP": -0.0959,
+    "REWARD": -0.0778,
+    "CARD_SELECT": -0.0181,
+    "TREASURE": -0.0166,
+    "EVENT": -0.0164,
+    "CRYSTAL": -0.0047,
+    "BUNDLE": -0.0002,
+    "SHOP": 0.0011,
+    "REST": 0.0027,
+    "CARD_REWARD": 0.1454
+  },
+  "loss_mean_dpwin_by_stage_kind": {
+    "act3_boss_b:COMBAT": -0.1789,
+    "act1_boss:COMBAT": -0.1089,
+    "act1_preboss:COMBAT": -0.0902,
+    "act2_preboss:COMBAT": -0.0892,
+    "act3_boss_a:COMBAT": -0.0711,
+    "act3_preboss:COMBAT": -0.0682,
+    "act1_preboss:REWARD": -0.0528,
+    "act2_boss:COMBAT": -0.047,
+    "act2_preboss:MAP": -0.0463,
+    "act1_preboss:MAP": -0.0254,
+    "act3_preboss:MAP": -0.0242,
+    "act2_preboss:REWARD": -0.0165,
+    "act2_preboss:EVENT": -0.011,
+    "act3_boss_b:CARD_SELECT": -0.0088,
+    "act3_preboss:REWARD": -0.0085,
+    "act2_preboss:TREASURE": -0.0061,
+    "act3_preboss:TREASURE": -0.0054,
+    "act1_preboss:TREASURE": -0.0051,
+    "act1_preboss:CARD_SELECT": -0.0051,
+    "act3_boss_a:CARD_SELECT": -0.0051
+  },
+  "loss_mean_dpwin_by_death_stage": {
+    "act1_boss": {
+      "act1_boss": -0.5293,
+      "act1_preboss": -0.1956
+    },
+    "act1_preboss": {
+      "act1_preboss": -0.7355
+    },
+    "act2_boss": {
+      "act2_boss": -0.4806,
+      "act2_preboss": -0.2451,
+      "act1_preboss": -0.0175,
+      "act1_boss": 0.0062
+    },
+    "act2_preboss": {
+      "act2_preboss": -0.659,
+      "act1_preboss": -0.0964,
+      "act1_boss": -0.0008
+    },
+    "act3_boss_a": {
+      "act3_boss_a": -0.4081,
+      "act3_preboss": -0.2053,
+      "act2_preboss": -0.118,
+      "act1_preboss": -0.0196,
+      "act2_boss": -0.0093,
+      "act1_boss": 0.018
+    },
+    "act3_boss_b": {
+      "act3_boss_b": -0.4693,
+      "act3_boss_a": -0.0976,
+      "act2_preboss": -0.094,
+      "act3_preboss": -0.0851,
+      "act1_preboss": -0.0174,
+      "act2_boss": 0.0065,
+      "act1_boss": 0.0244
+    },
+    "act3_preboss": {
+      "act3_preboss": -0.6496,
+      "act1_preboss": -0.0882,
+      "act2_preboss": -0.0505,
+      "act1_boss": 0.0255,
+      "act2_boss": 0.0445
+    }
+  },
+  "loss_cliffs": {
+    "mean_terminal_pwin_before_death": 0.0207,
+    "frac_turn_drop_ge_020": 0.7455,
+    "frac_turn_drop_ge_035": 0.4,
+    "frac_nonterm_step_drop_ge_015": 0.8848,
+    "median_worst_turn_drop": -0.311
+  },
+  "fatal_fight_entry_pwin_by_stage": {
+    "act1_boss": {
+      "n": 39,
+      "mean_entry_pwin": 0.5293,
+      "ge_050": 26,
+      "ge_075": 6
+    },
+    "act1_preboss": {
+      "n": 11,
+      "mean_entry_pwin": 0.4293,
+      "ge_050": 5,
+      "ge_075": 0
+    },
+    "act2_boss": {
+      "n": 15,
+      "mean_entry_pwin": 0.4806,
+      "ge_050": 7,
+      "ge_075": 2
+    },
+    "act2_preboss": {
+      "n": 14,
+      "mean_entry_pwin": 0.391,
+      "ge_050": 5,
+      "ge_075": 2
+    },
+    "act3_boss_a": {
+      "n": 15,
+      "mean_entry_pwin": 0.4081,
+      "ge_050": 6,
+      "ge_075": 4
+    },
+    "act3_boss_b": {
+      "n": 66,
+      "mean_entry_pwin": 0.4693,
+      "ge_050": 32,
+      "ge_075": 18
+    },
+    "act3_preboss": {
+      "n": 5,
+      "mean_entry_pwin": 0.4317,
+      "ge_050": 2,
+      "ge_075": 1
+    }
+  },
+  "fatal_fight_entry_pwin_top_enemies": {
+    "A3:Boss:AEONGLASS": {
+      "n": 30,
+      "mean_entry_pwin": 0.5398,
+      "ge_050": 18,
+      "ge_075": 10
+    },
+    "A3:Boss:QUEEN": {
+      "n": 26,
+      "mean_entry_pwin": 0.4084,
+      "ge_050": 9,
+      "ge_075": 5
+    },
+    "A3:Boss:TEST_SUBJECT": {
+      "n": 15,
+      "mean_entry_pwin": 0.5862,
+      "ge_050": 10,
+      "ge_075": 7
+    },
+    "A1:Boss:VANTOM": {
+      "n": 11,
+      "mean_entry_pwin": 0.5478,
+      "ge_050": 8,
+      "ge_075": 2
+    },
+    "A3:Boss:QUEEN + TORCH_HEAD_AMALGAM": {
+      "n": 10,
+      "mean_entry_pwin": 0.149,
+      "ge_050": 1,
+      "ge_075": 0
+    },
+    "A1:Boss:CEREMONIAL_BEAST": {
+      "n": 9,
+      "mean_entry_pwin": 0.4564,
+      "ge_050": 5,
+      "ge_075": 1
+    },
+    "A1:Boss:LAGAVULIN_MATRIARCH": {
+      "n": 8,
+      "mean_entry_pwin": 0.5603,
+      "ge_050": 5,
+      "ge_075": 2
+    },
+    "A2:Boss:KNOWLEDGE_DEMON": {
+      "n": 7,
+      "mean_entry_pwin": 0.3313,
+      "ge_050": 1,
+      "ge_075": 0
+    },
+    "A2:Boss:THE_INSATIABLE": {
+      "n": 5,
+      "mean_entry_pwin": 0.6985,
+      "ge_050": 5,
+      "ge_075": 2
+    },
+    "A1:Boss:WATERFALL_GIANT": {
+      "n": 5,
+      "mean_entry_pwin": 0.5553,
+      "ge_050": 4,
+      "ge_075": 1
+    },
+    "A1:Elite:TERROR_EEL": {
+      "n": 4,
+      "mean_entry_pwin": 0.4742,
+      "ge_050": 2,
+      "ge_075": 0
+    },
+    "A2:Elite:ENTOMANCER": {
+      "n": 4,
+      "mean_entry_pwin": 0.519,
+      "ge_050": 2,
+      "ge_075": 1
+    },
+    "A1:Boss:SOUL_FYSH": {
+      "n": 4,
+      "mean_entry_pwin": 0.5591,
+      "ge_050": 3,
+      "ge_075": 0
+    },
+    "A1:Elite:WRIGGLER + WRIGGLER": {
+      "n": 3,
+      "mean_entry_pwin": 0.5414,
+      "ge_050": 2,
+      "ge_075": 0
+    },
+    "A2:Elite:DECIMILLIPEDE_SEGMENT_BACK + DECIMILLIPEDE_SEGMENT_FRONT + DECIMILLIPEDE_SEGMENT_MIDDLE": {
+      "n": 3,
+      "mean_entry_pwin": 0.6099,
+      "ge_050": 2,
+      "ge_075": 1
+    },
+    "A3:Elite:SOUL_NEXUS": {
+      "n": 3,
+      "mean_entry_pwin": 0.5391,
+      "ge_050": 2,
+      "ge_075": 1
+    },
+    "A2:Boss:CRUSHER + ROCKET": {
+      "n": 2,
+      "mean_entry_pwin": 0.5231,
+      "ge_050": 1,
+      "ge_075": 0
+    },
+    "A2:Monster:PARAFRIGHT + THE_OBSCURA": {
+      "n": 2,
+      "mean_entry_pwin": 0.1675,
+      "ge_050": 0,
+      "ge_075": 0
+    },
+    "A1:Boss:KIN_PRIEST": {
+      "n": 2,
+      "mean_entry_pwin": 0.5083,
+      "ge_050": 1,
+      "ge_075": 0
+    },
+    "A2:Monster:LOUSE_PROGENITOR": {
+      "n": 2,
+      "mean_entry_pwin": 0.4179,
+      "ge_050": 1,
+      "ge_075": 0
+    }
+  },
+  "uncertainty_profile_weighted": {
+    "act1_preboss:COMBAT": {
+      "steps_per_run_active": 88.18,
+      "top1_lt_070_per_run": 46.21,
+      "top1_lt_055_per_run": 38.16
+    },
+    "act2_preboss:COMBAT": {
+      "steps_per_run_active": 51.14,
+      "top1_lt_070_per_run": 24.43,
+      "top1_lt_055_per_run": 17.97
+    },
+    "act3_preboss:COMBAT": {
+      "steps_per_run_active": 26.94,
+      "top1_lt_070_per_run": 11.72,
+      "top1_lt_055_per_run": 8.1
+    },
+    "act1_boss:COMBAT": {
+      "steps_per_run_active": 24.46,
+      "top1_lt_070_per_run": 9.83,
+      "top1_lt_055_per_run": 6.89
+    },
+    "act2_boss:COMBAT": {
+      "steps_per_run_active": 14.16,
+      "top1_lt_070_per_run": 5.95,
+      "top1_lt_055_per_run": 4.22
+    },
+    "act1_preboss:CARD_REWARD": {
+      "steps_per_run_active": 8.2,
+      "top1_lt_070_per_run": 1.92,
+      "top1_lt_055_per_run": 0.7
+    },
+    "act3_boss_a:COMBAT": {
+      "steps_per_run_active": 9.26,
+      "top1_lt_070_per_run": 1.82,
+      "top1_lt_055_per_run": 0.99
+    },
+    "act2_preboss:CARD_SELECT": {
+      "steps_per_run_active": 4.1,
+      "top1_lt_070_per_run": 1.03,
+      "top1_lt_055_per_run": 0.67
+    },
+    "act1_preboss:CARD_SELECT": {
+      "steps_per_run_active": 5.78,
+      "top1_lt_070_per_run": 0.78,
+      "top1_lt_055_per_run": 0.49
+    },
+    "act3_preboss:CARD_SELECT": {
+      "steps_per_run_active": 2.27,
+      "top1_lt_070_per_run": 0.66,
+      "top1_lt_055_per_run": 0.41
+    },
+    "act2_preboss:CARD_REWARD": {
+      "steps_per_run_active": 4.14,
+      "top1_lt_070_per_run": 0.55,
+      "top1_lt_055_per_run": 0.17
+    },
+    "act3_boss_b:COMBAT": {
+      "steps_per_run_active": 3.41,
+      "top1_lt_070_per_run": 0.52,
+      "top1_lt_055_per_run": 0.28
+    },
+    "act1_preboss:SHOP": {
+      "steps_per_run_active": 2.19,
+      "top1_lt_070_per_run": 0.39,
+      "top1_lt_055_per_run": 0.17
+    },
+    "act2_preboss:SHOP": {
+      "steps_per_run_active": 1.52,
+      "top1_lt_070_per_run": 0.32,
+      "top1_lt_055_per_run": 0.16
+    },
+    "act3_preboss:CARD_REWARD": {
+      "steps_per_run_active": 1.65,
+      "top1_lt_070_per_run": 0.27,
+      "top1_lt_055_per_run": 0.07
+    },
+    "act3_preboss:SHOP": {
+      "steps_per_run_active": 1.09,
+      "top1_lt_070_per_run": 0.26,
+      "top1_lt_055_per_run": 0.11
+    },
+    "act1_preboss:MAP": {
+      "steps_per_run_active": 11.45,
+      "top1_lt_070_per_run": 0.24,
+      "top1_lt_055_per_run": 0.03
+    },
+    "act1_boss:CARD_SELECT": {
+      "steps_per_run_active": 0.71,
+      "top1_lt_070_per_run": 0.22,
+      "top1_lt_055_per_run": 0.11
+    },
+    "act2_boss:CARD_SELECT": {
+      "steps_per_run_active": 0.77,
+      "top1_lt_070_per_run": 0.18,
+      "top1_lt_055_per_run": 0.12
+    },
+    "act3_boss_a:CARD_SELECT": {
+      "steps_per_run_active": 0.72,
+      "top1_lt_070_per_run": 0.16,
+      "top1_lt_055_per_run": 0.1
+    }
+  },
+  "elapsed_s": 1781.7,
+  "partial": false,
+  "decisions": 199149
+}

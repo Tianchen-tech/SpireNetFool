@@ -1,0 +1,190 @@
+{
+ "pairs": 200,
+ "won_off": 183,
+ "won_on": 181,
+ "win_rate_off": 0.915,
+ "win_rate_on": 0.905,
+ "wilson95_off": [
+  0.8681,
+  0.9463
+ ],
+ "gained": 6,
+ "lost": 8,
+ "lift_pp": -1.0,
+ "mcnemar_p": 0.7905,
+ "boss_a": {
+  "won_off": 197,
+  "won_on": 196,
+  "gained": 2,
+  "lost": 3
+ },
+ "both_won": 175,
+ "boss_a_both_won": 194,
+ "boss_a_hp_saved_mean": -0.5,
+ "boss_a_hp_differs": 19,
+ "search": {
+  "pairs_searched": 83,
+  "pairs_with_override": 34,
+  "searched_decs": 2275,
+  "overrides": 52,
+  "s2_decs": 512,
+  "s3_decs": 65,
+  "s1_zero_var": 482,
+  "s2_rej_gain": 225,
+  "s2_rej_t": 60,
+  "s2_rej_dv": 175,
+  "skip_pwin_hi": 17691,
+  "skip_pwin_lo": 0,
+  "skip_conf": 0,
+  "child_aborts": 0
+ },
+ "outcome_changed_seeds": [
+  "UYVLF74CB0SB",
+  "S14DTJCFT3V3",
+  "CKGHW8YJJJA8",
+  "4IFR14ZE9JYQ",
+  "I4XVUQ6HZZ6J",
+  "KO2SZ669L38V",
+  "L52FBLWQGMUN",
+  "ZSX33ZKBR784",
+  "ZIYT4GSWHCWN",
+  "CMFDW1UJE8ZN",
+  "ILJEAQGX3NH6",
+  "UKQMNLLVTYQ8",
+  "TJP1DA8UHASB",
+  "X1BWTZFTFP4Y"
+ ],
+ "unexplained_differences": [],
+ "wall_s": {
+  "off_mean": 72.51,
+  "on_mean": 208.6,
+  "on_mean_searched": 401.75,
+  "on_max": 1124.14
+ },
+ "by_boss": {
+  "TEST_SUBJECT_BOSS → AEONGLASS_BOSS": {
+   "pairs": 42,
+   "won_off": 37,
+   "won_on": 38,
+   "searched": 736,
+   "overrides": 15
+  },
+  "QUEEN_BOSS → TEST_SUBJECT_BOSS": {
+   "pairs": 33,
+   "won_off": 32,
+   "won_on": 28,
+   "searched": 366,
+   "overrides": 11
+  },
+  "AEONGLASS_BOSS → TEST_SUBJECT_BOSS": {
+   "pairs": 33,
+   "won_off": 30,
+   "won_on": 31,
+   "searched": 299,
+   "overrides": 8
+  },
+  "QUEEN_BOSS → AEONGLASS_BOSS": {
+   "pairs": 32,
+   "won_off": 29,
+   "won_on": 30,
+   "searched": 304,
+   "overrides": 5
+  },
+  "AEONGLASS_BOSS → QUEEN_BOSS": {
+   "pairs": 30,
+   "won_off": 27,
+   "won_on": 27,
+   "searched": 287,
+   "overrides": 6
+  },
+  "TEST_SUBJECT_BOSS → QUEEN_BOSS": {
+   "pairs": 30,
+   "won_off": 28,
+   "won_on": 27,
+   "searched": 283,
+   "overrides": 7
+  }
+ },
+ "door_seeds": 200,
+ "skipped_seeds": 17,
+ "door_reach_rate": 0.9217,
+ "dev1000_reference": {
+  "door_won": 834,
+  "door_games": 916,
+  "games": 1000,
+  "door_win_rate": 0.9105,
+  "door_reach_rate": 0.916
+ },
+ "audit": {
+  "excluded": {},
+  "examples": [],
+  "bad_lines": 0,
+  "host_recovered": 0
+ },
+ "attempts": [
+  "a20261207-030509"
+ ],
+ "args": [
+  "--checkpoint",
+  "../checkpoints/FOOL-s44fr4-h15-v255133-ema.pt",
+  "--host-config",
+  "configs/hosts/colab_search.toml",
+  "--removal-ratings",
+  "configs/removal-ratings.json",
+  "--no-shards",
+  "--char",
+  "FOOL",
+  "--ascension",
+  "10",
+  "--device",
+  "cuda",
+  "--ab-paired-lift",
+  "--only-boss-act",
+  "3",
+  "--joint-double-boss",
+  "--m3",
+  "12"
+ ],
+ "workers": [
+  {
+   "attempt": "a20261207-030509",
+   "worker": "a01",
+   "max_games": 40,
+   "pairs": 40,
+   "finished": true,
+   "err_bytes": 2938
+  },
+  {
+   "attempt": "a20261207-030509",
+   "worker": "a02",
+   "max_games": 40,
+   "pairs": 40,
+   "finished": true,
+   "err_bytes": 2322
+  },
+  {
+   "attempt": "a20261207-030509",
+   "worker": "a03",
+   "max_games": 40,
+   "pairs": 40,
+   "finished": true,
+   "err_bytes": 3004
+  },
+  {
+   "attempt": "a20261207-030509",
+   "worker": "a04",
+   "max_games": 40,
+   "pairs": 40,
+   "finished": true,
+   "err_bytes": 2928
+  },
+  {
+   "attempt": "a20261207-030509",
+   "worker": "a05",
+   "max_games": 40,
+   "pairs": 40,
+   "finished": true,
+   "err_bytes": 2782
+  }
+ ]
+}

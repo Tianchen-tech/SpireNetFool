@@ -1,0 +1,158 @@
+{
+  "n_pairs": 200,
+  "greedy_wins": 171,
+  "beam_wins": 177,
+  "greedy_wr_pct": 85.5,
+  "beam_wr_pct": 88.5,
+  "lift_pp": 3.0,
+  "paired_se_pp": 1.9937086978441199,
+  "paired_ci95_pp": [
+    -0.9076690477744749,
+    6.907669047774474
+  ],
+  "mcnemar_p": 0.210113525390625,
+  "rescued": 11,
+  "hurt": 5,
+  "both_win": 166,
+  "both_loss": 18,
+  "zero_override_pairs": 148,
+  "zero_override_mismatches": 3,
+  "overridden_pairs": 52,
+  "overridden_rescued": 11,
+  "overridden_hurt": 5,
+  "by_target": {
+    "act1_elite": {
+      "pairs_reached": 200,
+      "pairs_searched": 95,
+      "pairs_overridden": 9,
+      "total_overrides": 13,
+      "rescued": 5,
+      "hurt": 1,
+      "both_won_exit_hp_delta_pp": -0.0098372513562387
+    },
+    "act1_boss": {
+      "pairs_reached": 197,
+      "pairs_searched": 97,
+      "pairs_overridden": 14,
+      "total_overrides": 20,
+      "rescued": 4,
+      "hurt": 1,
+      "both_won_exit_hp_delta_pp": -0.43620320855614975
+    },
+    "act2_elite": {
+      "pairs_reached": 192,
+      "pairs_searched": 49,
+      "pairs_overridden": 4,
+      "total_overrides": 4,
+      "rescued": 1,
+      "hurt": 0,
+      "both_won_exit_hp_delta_pp": -0.3744957983193277
+    },
+    "act2_boss": {
+      "pairs_reached": 192,
+      "pairs_searched": 97,
+      "pairs_overridden": 8,
+      "total_overrides": 8,
+      "rescued": 1,
+      "hurt": 1,
+      "both_won_exit_hp_delta_pp": 0.008633879781420703
+    },
+    "act3_elite": {
+      "pairs_reached": 187,
+      "pairs_searched": 47,
+      "pairs_overridden": 11,
+      "total_overrides": 14,
+      "rescued": 4,
+      "hurt": 0,
+      "both_won_exit_hp_delta_pp": 1.3336386768447837
+    },
+    "boss_b": {
+      "pairs_reached": 188,
+      "pairs_searched": 50,
+      "pairs_overridden": 22,
+      "total_overrides": 35,
+      "rescued": 3,
+      "hurt": 3,
+      "both_won_exit_hp_delta_pp": 0.580301204819277
+    }
+  },
+  "by_search_idx": {
+    "1": {
+      "total_searches": 3334,
+      "total_overrides": 68,
+      "pairs_overridden": 44,
+      "rescued": 11,
+      "hurt": 4,
+      "only_this_idx_pairs": 31,
+      "only_this_idx_rescued": 10,
+      "only_this_idx_hurt": 2
+    },
+    "2": {
+      "total_searches": 1477,
+      "total_overrides": 26,
+      "pairs_overridden": 21,
+      "rescued": 1,
+      "hurt": 3,
+      "only_this_idx_pairs": 8,
+      "only_this_idx_rescued": 0,
+      "only_this_idx_hurt": 1
+    }
+  },
+  "by_greedy_death_stage": {
+    "won": {
+      "pairs": 171,
+      "rescued": 0,
+      "hurt": 5
+    },
+    "act1_elite": {
+      "pairs": 3,
+      "rescued": 1,
+      "hurt": 0
+    },
+    "act1_boss": {
+      "pairs": 8,
+      "rescued": 3,
+      "hurt": 0
+    },
+    "act3_monster": {
+      "pairs": 1,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "boss_b": {
+      "pairs": 11,
+      "rescued": 7,
+      "hurt": 0
+    },
+    "act1_monster": {
+      "pairs": 1,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "act2_boss": {
+      "pairs": 3,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "boss_a": {
+      "pairs": 1,
+      "rescued": 0,
+      "hurt": 0
+    },
+    "act3_elite": {
+      "pairs": 1,
+      "rescued": 0,
+      "hurt": 0
+    }
+  },
+  "timing": {
+    "mean_greedy_s": 26.464311000000002,
+    "mean_beam_s": 72.54464049999997,
+    "mean_beam_overhead_s": 46.08032949999997,
+    "mean_beam_s_per_search": 2.0426466431095402,
+    "total_searches": 4811,
+    "total_overrides": 94,
+    "total_aborts": 0,
+    "total_prefix_aborts": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "seed": "C2SGGAEB2SGK",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.7013,
+  "boss_b_entry_pwin": 0.9966,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 23.03
+}

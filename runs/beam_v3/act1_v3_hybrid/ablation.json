@@ -1,0 +1,58 @@
+{
+  "config": {
+    "target": "act1_boss",
+    "panel": "act1_rank40.json",
+    "extra": [
+      "--width",
+      "4",
+      "--branch-k",
+      "3",
+      "--max-depth",
+      "8",
+      "--max-finalists",
+      "6",
+      "--leaf-turns",
+      "1",
+      "--k-leaf-worlds",
+      "6",
+      "--confirm-worlds",
+      "16",
+      "--confirm-leaf-turns",
+      "2",
+      "--confirm-trigger",
+      "0.04",
+      "--verify-margin",
+      "0.05",
+      "--m-verify-worlds",
+      "16",
+      "--no-graphs",
+      "--verify-chunk",
+      "48"
+    ],
+    "panel_sha256": "896a0d295ee59c7a9613f8829dd90553cbe65a6470bcf820f317feee1610fc6a",
+    "probe_sha256": "ee54d033719d327c33c7064f4ed27f6f22305b05ae5a390149f554f8d441e30d"
+  },
+  "n_cases": 40,
+  "workers": [
+    {
+      "worker": 0,
+      "pid": 14297
+    },
+    {
+      "worker": 1,
+      "pid": 14336
+    },
+    {
+      "worker": 2,
+      "pid": 14388
+    },
+    {
+      "worker": 3,
+      "pid": 14439
+    },
+    {
+      "worker": 4,
+      "pid": 25090
+    }
+  ]
+}

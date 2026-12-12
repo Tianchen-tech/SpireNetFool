@@ -1,0 +1,105 @@
+{
+  "idx": 86,
+  "seed": "2DYVC8WVE4BN",
+  "targets": [
+    "act1_boss",
+    "act2_boss",
+    "boss_b"
+  ],
+  "greedy": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Event",
+    "death_stage": "won",
+    "decisions": 748,
+    "seconds": 32.1834,
+    "target_entry_hp": {
+      "act1_boss": 0.4935,
+      "act2_boss": 0.8052,
+      "boss_b": 0.6753
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.4805,
+      "act2_boss": 0.5584,
+      "boss_b": 0.5584
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    }
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 731,
+    "seconds": 104.5882,
+    "target_entry_hp": {
+      "act1_boss": 0.4935,
+      "act2_boss": 0.6883,
+      "boss_b": 0.8442
+    },
+    "target_exit_hp": {
+      "act1_boss": 0.0779,
+      "act2_boss": 0.1299,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_boss": true,
+      "act2_boss": true,
+      "boss_b": true
+    },
+    "turns_searched": 28,
+    "searches_by_target": {
+      "act1_boss": 13,
+      "act2_boss": 7,
+      "boss_b": 8
+    },
+    "overrides_count": 2,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 73.1291,
+    "overrides": [
+      {
+        "target": "act1_boss",
+        "turn": 2,
+        "search_idx": 1,
+        "step": 188,
+        "cur_pwin": 0.61786,
+        "dpwin": 0.05355,
+        "dval": 0.0644,
+        "greedy_leaf_pwin": 0.60147,
+        "beam_leaf_pwin": 0.65502,
+        "beam_seq_len": 1,
+        "greedy_seq_len": 8,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 3.4404
+      },
+      {
+        "target": "boss_b",
+        "turn": 8,
+        "search_idx": 1,
+        "step": 717,
+        "cur_pwin": 0.90192,
+        "dpwin": 0.06002,
+        "dval": 0.06562,
+        "greedy_leaf_pwin": 0.87548,
+        "beam_leaf_pwin": 0.9355,
+        "beam_seq_len": 3,
+        "greedy_seq_len": 7,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:card_generated",
+        "beam_s": 2.2533
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

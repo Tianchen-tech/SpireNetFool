@@ -1,0 +1,370 @@
+{
+  "name": "FOOL-act1-boss-beam-rank-40",
+  "character": "FOOL",
+  "ascension": 10,
+  "source": "FOOL-a10-dev1000",
+  "sampling": "losses: games lost at the act-1 boss; wins: won games with act-1 boss entry_hp < 0.75; each ordered by SHA256('beam-rank-v1/' + seed), first 20 + 20 alternating",
+  "target": "act1_boss",
+  "cases": [
+    {
+      "seed": "LDT3QBBL8XJ8",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7013,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "WATERFALL_GIANT"
+      ]
+    },
+    {
+      "seed": "Z1ETX1IOTS1J",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.7403,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "K7QSJYIUS9RE",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7792,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "LAGAVULIN_MATRIARCH"
+      ]
+    },
+    {
+      "seed": "JU4NM0US6G8M",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.506,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "BKOV8XY835HT",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.4935,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "CEREMONIAL_BEAST"
+      ]
+    },
+    {
+      "seed": "A0J6S901N2BT",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6429,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "YAV1W6XY8Q39",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7826,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "CEREMONIAL_BEAST"
+      ]
+    },
+    {
+      "seed": "2FVDSESKY9MX",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6104,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "2UULLCFFZX76",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.789,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "LAGAVULIN_MATRIARCH"
+      ]
+    },
+    {
+      "seed": "MUM90FH4PU4L",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.7013,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "DVQ59XHVWWA1",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.6024,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "LAGAVULIN_MATRIARCH"
+      ]
+    },
+    {
+      "seed": "LQNSA6VAE6DA",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6234,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "BTCLQMZ4R7HB",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7662,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "KIN_PRIEST"
+      ]
+    },
+    {
+      "seed": "4X26XBHY7MZS",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6506,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "66AAZAKFYC6W",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.971,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "CEREMONIAL_BEAST"
+      ]
+    },
+    {
+      "seed": "D27DV900DYX7",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.7013,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "05DL4P3XXANX",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.9481,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "WATERFALL_GIANT"
+      ]
+    },
+    {
+      "seed": "Y7HAOIQHB8YK",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.747,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "E4D7ZSCZIJ6I",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.5584,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "VANTOM"
+      ]
+    },
+    {
+      "seed": "OZGXZJA6PQTG",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.2857,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "P7R0UPANLT4Y",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7143,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "LAGAVULIN_MATRIARCH"
+      ]
+    },
+    {
+      "seed": "7PH3AYLPJUTH",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.5974,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "BEH4D8GWH194",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 1.0,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "VANTOM"
+      ]
+    },
+    {
+      "seed": "A5JXS0C1JCAH",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6629,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "3EVB2JHJ2KIR",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.8312,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "SOUL_FYSH"
+      ]
+    },
+    {
+      "seed": "J1Q0IKT9DDL5",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6234,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "7C6UJMARSUN9",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.3896,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "LAGAVULIN_MATRIARCH"
+      ]
+    },
+    {
+      "seed": "RGYHXQ2AMZP7",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.4935,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "JR5YC741WF9L",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.5065,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "WATERFALL_GIANT"
+      ]
+    },
+    {
+      "seed": "ZL0LHHRPZTMS",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6049,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "IAC3PKXJ9FY3",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 1.0,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "VANTOM"
+      ]
+    },
+    {
+      "seed": "A1NGZTMUVBFZ",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6494,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "H6L6ZLMDX9G9",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.8182,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "SOUL_FYSH"
+      ]
+    },
+    {
+      "seed": "B2F31N6EFHVR",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.7349,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "EN74HOQ78A70",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.8214,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "VANTOM"
+      ]
+    },
+    {
+      "seed": "QGZPPE2WSHF9",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.5325,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "NM1ZC8FWNG48",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.7662,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "CEREMONIAL_BEAST"
+      ]
+    },
+    {
+      "seed": "78ZBQQJ4XJA3",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.7273,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "Y2CHIB016M9R",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_target_hp": 0.8571,
+      "dev1000_lost_at": "act1_boss",
+      "dev1000_enemies": [
+        "WATERFALL_GIANT"
+      ]
+    },
+    {
+      "seed": "W3F8M259VPX1",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_target_hp": 0.6023,
+      "dev1000_lost_at": null,
+      "dev1000_enemies": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "seed": "QGZPPE2WSHF9",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "target": "act2_boss",
+  "verify_horizon": "game",
+  "verify_arms": [
+    "greedy",
+    "first_step",
+    "det_prefix"
+  ],
+  "reached_target": true,
+  "target_entry_hp": 0.6494,
+  "target_entry_pwin": 0.9638,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 184.81
+}

@@ -1,0 +1,266 @@
+{
+  "name": "FOOL-macro-1step-64",
+  "character": "FOOL",
+  "ascension": 10,
+  "source": "FOOL-a10-dev1000",
+  "sampling": "first 64 by SHA256('macro-1step-v1/' + seed); no outcome filtering",
+  "dev1000_wins": 48,
+  "cases": [
+    {
+      "seed": "CB22J14XWHKV",
+      "dev1000_win": true
+    },
+    {
+      "seed": "4BVHZW5V99QV",
+      "dev1000_win": false
+    },
+    {
+      "seed": "YE0F5US3UQ5S",
+      "dev1000_win": true
+    },
+    {
+      "seed": "LRMFAY09Z6KH",
+      "dev1000_win": false
+    },
+    {
+      "seed": "8M6ND6ZL76BC",
+      "dev1000_win": false
+    },
+    {
+      "seed": "YXH5274LX1K3",
+      "dev1000_win": false
+    },
+    {
+      "seed": "Q0QFX4C6BIRB",
+      "dev1000_win": true
+    },
+    {
+      "seed": "39J6CT0UWH1B",
+      "dev1000_win": true
+    },
+    {
+      "seed": "HYX02BDGE8VQ",
+      "dev1000_win": true
+    },
+    {
+      "seed": "162A65G74D0P",
+      "dev1000_win": true
+    },
+    {
+      "seed": "NAZ2X7JLDN4C",
+      "dev1000_win": true
+    },
+    {
+      "seed": "0TNLQUT5FGTX",
+      "dev1000_win": false
+    },
+    {
+      "seed": "NE0Q7RR85G4A",
+      "dev1000_win": false
+    },
+    {
+      "seed": "LJWQ241EDTQM",
+      "dev1000_win": true
+    },
+    {
+      "seed": "B09B1GP59CG0",
+      "dev1000_win": true
+    },
+    {
+      "seed": "VC9ZPXTWA8IG",
+      "dev1000_win": true
+    },
+    {
+      "seed": "9DO2S2RV7DDT",
+      "dev1000_win": true
+    },
+    {
+      "seed": "8RMTM5CBTJFA",
+      "dev1000_win": false
+    },
+    {
+      "seed": "NRYPA5KV7K06",
+      "dev1000_win": true
+    },
+    {
+      "seed": "NBHMH1XGPB5K",
+      "dev1000_win": true
+    },
+    {
+      "seed": "ZMXLTAXW43R0",
+      "dev1000_win": true
+    },
+    {
+      "seed": "G4QFZH35RJSU",
+      "dev1000_win": true
+    },
+    {
+      "seed": "PS5SG0MIT2AB",
+      "dev1000_win": false
+    },
+    {
+      "seed": "PSZ56DNBLSFF",
+      "dev1000_win": true
+    },
+    {
+      "seed": "U9SENUEEJ7TU",
+      "dev1000_win": true
+    },
+    {
+      "seed": "CUNM673YM1BW",
+      "dev1000_win": true
+    },
+    {
+      "seed": "CAVR5R6O91O6",
+      "dev1000_win": true
+    },
+    {
+      "seed": "GQRFCZ3CKX6N",
+      "dev1000_win": true
+    },
+    {
+      "seed": "NTS6NBMT38NG",
+      "dev1000_win": true
+    },
+    {
+      "seed": "KEGJMYEK78AD",
+      "dev1000_win": true
+    },
+    {
+      "seed": "YEVL1A1KRY0V",
+      "dev1000_win": true
+    },
+    {
+      "seed": "IMBS6C7558JI",
+      "dev1000_win": false
+    },
+    {
+      "seed": "UG08TKJFRZK2",
+      "dev1000_win": true
+    },
+    {
+      "seed": "2MGBOG20EUJ7",
+      "dev1000_win": true
+    },
+    {
+      "seed": "MPAPLPMWRU8P",
+      "dev1000_win": false
+    },
+    {
+      "seed": "A1NGZTMUVBFZ",
+      "dev1000_win": true
+    },
+    {
+      "seed": "5ZHW7UWS9IGS",
+      "dev1000_win": true
+    },
+    {
+      "seed": "HTIR1SH17ARQ",
+      "dev1000_win": true
+    },
+    {
+      "seed": "HKQ2E17IC607",
+      "dev1000_win": true
+    },
+    {
+      "seed": "M82I1GKTNGUM",
+      "dev1000_win": true
+    },
+    {
+      "seed": "4Q1ONXJ8Y86F",
+      "dev1000_win": true
+    },
+    {
+      "seed": "C5DIZ3WRSIWO",
+      "dev1000_win": false
+    },
+    {
+      "seed": "W4KIFMO0SPVB",
+      "dev1000_win": true
+    },
+    {
+      "seed": "WENH0EST7TOM",
+      "dev1000_win": false
+    },
+    {
+      "seed": "JR5YC741WF9L",
+      "dev1000_win": false
+    },
+    {
+      "seed": "KR6EHC01SBBE",
+      "dev1000_win": false
+    },
+    {
+      "seed": "WCN1QVZEVZW8",
+      "dev1000_win": true
+    },
+    {
+      "seed": "UHFMYK1L18LN",
+      "dev1000_win": true
+    },
+    {
+      "seed": "HQDV1Q7ZMZ67",
+      "dev1000_win": true
+    },
+    {
+      "seed": "B90BT91VXFMB",
+      "dev1000_win": true
+    },
+    {
+      "seed": "4J423GKE6H7M",
+      "dev1000_win": false
+    },
+    {
+      "seed": "UHQENR8YG4B1",
+      "dev1000_win": true
+    },
+    {
+      "seed": "FW0QGGIEBUEK",
+      "dev1000_win": true
+    },
+    {
+      "seed": "TAU9L5433XEP",
+      "dev1000_win": true
+    },
+    {
+      "seed": "ETXBLANZZYW6",
+      "dev1000_win": true
+    },
+    {
+      "seed": "CA5RD7RYZ7FM",
+      "dev1000_win": true
+    },
+    {
+      "seed": "BWIYGCGAG1W6",
+      "dev1000_win": true
+    },
+    {
+      "seed": "EROI9H6EHJVK",
+      "dev1000_win": true
+    },
+    {
+      "seed": "N3NN66H53YQD",
+      "dev1000_win": true
+    },
+    {
+      "seed": "1V7O8V5F58K2",
+      "dev1000_win": true
+    },
+    {
+      "seed": "FOF4RMT5D7UV",
+      "dev1000_win": true
+    },
+    {
+      "seed": "WNHSKR6WZCRA",
+      "dev1000_win": true
+    },
+    {
+      "seed": "P85S8TYPUQM6",
+      "dev1000_win": false
+    },
+    {
+      "seed": "2UBPGVH1UEJU",
+      "dev1000_win": true
+    }
+  ]
+}

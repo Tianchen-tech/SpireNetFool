@@ -1,0 +1,177 @@
+{
+  "device": "Tesla T4",
+  "paired": [
+    {
+      "seed": "N2FFQQAQCD09",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.9891,
+        0.8351,
+        1.0,
+        0.3529
+      ],
+      "on_hp": [
+        0.9891,
+        0.8351,
+        1.0,
+        0.3529
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "MRWNPJM6MC2N",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.6437,
+        0.8736,
+        1.0,
+        1.0
+      ],
+      "on_hp": [
+        0.6437,
+        0.8736,
+        1.0,
+        1.0
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "AM648CUVLWEH",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.5065,
+        0.7143,
+        1.0,
+        0.6667
+      ],
+      "on_hp": [
+        0.5065,
+        0.7143,
+        1.0,
+        0.6667
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "39J6CT0UWH1B",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.6104,
+        1.0,
+        1.0,
+        0.9294
+      ],
+      "on_hp": [
+        0.6104,
+        1.0,
+        1.0,
+        0.9294
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "MHBM14959KA8",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.5974,
+        0.4483,
+        0.9425,
+        0.7241
+      ],
+      "on_hp": [
+        0.5974,
+        0.4483,
+        0.9425,
+        0.7241
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "49FUHEQKUY2N",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.5584,
+        0.7471,
+        1.0,
+        0.6
+      ],
+      "on_hp": [
+        0.5584,
+        0.7471,
+        1.0,
+        0.6
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "MT7AEHD2TPWK",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.8442,
+        0.881,
+        1.0,
+        0.381
+      ],
+      "on_hp": [
+        0.8442,
+        0.881,
+        1.0,
+        0.381
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    },
+    {
+      "seed": "3ZL7FZP3PRCH",
+      "off": "win",
+      "on": "win",
+      "off_hp": [
+        0.7273,
+        0.5195,
+        1.0,
+        0.6538
+      ],
+      "on_hp": [
+        0.7273,
+        0.5195,
+        1.0,
+        0.6538
+      ],
+      "same_entry": true,
+      "changed_action": false,
+      "unchanged_policy_diverged": false
+    }
+  ],
+  "seconds": {
+    "off": 257.235198655,
+    "on": 314.9975725570001
+  },
+  "rescues": 0,
+  "regressions": 0,
+  "entry_mismatches": 0,
+  "unchanged_policy_divergences": 0,
+  "searches": 12,
+  "overrides": 0,
+  "changed_seeds": 0,
+  "aborted_searches": 0
+}

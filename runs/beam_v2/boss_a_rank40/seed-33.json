@@ -1,0 +1,21 @@
+{
+  "seed": "1GV4D97L98PG",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "target": "boss_a",
+  "verify_horizon": "game",
+  "verify_arms": [
+    "greedy",
+    "first_step",
+    "det_prefix"
+  ],
+  "reached_target": true,
+  "target_entry_hp": 1.0,
+  "target_entry_pwin": 0.9868,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 179.05
+}

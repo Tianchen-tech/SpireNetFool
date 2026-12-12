@@ -1,0 +1,60 @@
+{
+  "games": 1000,
+  "wins": 834,
+  "losses": 166,
+  "win_rate": 0.834,
+  "wilson95": [
+    0.8096691971622607,
+    0.8557745281693885
+  ],
+  "losses_by_act": {
+    "1": 50,
+    "2": 29,
+    "3": 87
+  },
+  "losses_by_room": {
+    "Boss": 136,
+    "Elite": 23,
+    "Monster": 7
+  },
+  "enemies_at_defeat": {
+    "AEONGLASS": 31,
+    "QUEEN": 26,
+    "TEST_SUBJECT": 15,
+    "VANTOM": 11,
+    "QUEEN + TORCH_HEAD_AMALGAM": 10,
+    "CEREMONIAL_BEAST": 9,
+    "LAGAVULIN_MATRIARCH": 8,
+    "KNOWLEDGE_DEMON": 7,
+    "THE_INSATIABLE": 5,
+    "WATERFALL_GIANT": 5,
+    "ENTOMANCER": 4,
+    "TERROR_EEL": 4,
+    "SOUL_FYSH": 4,
+    "WRIGGLER + WRIGGLER": 3,
+    "SOUL_NEXUS": 3,
+    "DECIMILLIPEDE_SEGMENT_BACK + DECIMILLIPEDE_SEGMENT_FRONT + DECIMILLIPEDE_SEGMENT_MIDDLE": 3,
+    "CRUSHER + ROCKET": 2,
+    "PARAFRIGHT + THE_OBSCURA": 2,
+    "KIN_PRIEST": 2,
+    "LOUSE_PROGENITOR": 2,
+    "OVICOPTER + TOUGH_EGG + TOUGH_EGG + TOUGH_EGG": 1,
+    "CRUSHER": 1,
+    "INFESTED_PRISM": 1,
+    "FLAIL_KNIGHT + SPECTRAL_KNIGHT": 1,
+    "VINE_SHAMBLER": 1,
+    "BYGONE_EFFIGY": 1,
+    "MECHA_KNIGHT": 1,
+    "OVICOPTER + TOUGH_EGG + TOUGH_EGG": 1,
+    "BYRDONIS": 1,
+    "PHANTASMAL_GARDENER + PHANTASMAL_GARDENER": 1
+  },
+  "mean_floor": 46.766,
+  "decisions": 754193,
+  "duplicates_identical": 0,
+  "finished_shards": 1,
+  "partial_shards": 0,
+  "interrupted_shards": 0,
+  "not_counted": 0,
+  "torn_lines": 0
+}

@@ -1,0 +1,335 @@
+{
+  "name": "FOOL-boss-b-beam-rank-40",
+  "character": "FOOL",
+  "ascension": 10,
+  "source": "FOOL-a10-dev1000",
+  "sampling": "20 Boss-B losses + 20 Boss-B wins with entry_hp < 0.75, interleaved by SHA256('beam-rank-v1/' + seed)",
+  "cases": [
+    {
+      "seed": "C5DIZ3WRSIWO",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.0779,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "A0J6S901N2BT",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6277,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "G9NUE1WAFDYJ",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.1884,
+      "dev1000_enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "MUM90FH4PU4L",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.5974,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "YXH5274LX1K3",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.0649,
+      "dev1000_enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "4X26XBHY7MZS",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6729,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "SDSRFJZEMNT5",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.8312,
+      "dev1000_enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "NBHMH1XGPB5K",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.7403,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "DJN02SY96JCM",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.025,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "N09US61QJS2T",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.3579,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "L65IIQZ4DYRF",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.8052,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "IMHGGE1PFFUM",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.5238,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "XJCC3ZQP82Q9",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.8642,
+      "dev1000_enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "MT7AEHD2TPWK",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.381,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "ACYII542QXFM",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.1034,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "A5JXS0C1JCAH",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6742,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "5ZJU0RGQ4EY2",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.1261,
+      "dev1000_enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "9DO2S2RV7DDT",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.5464,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "V9GZ3PA8TZZE",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 1.0,
+      "dev1000_enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "J1Q0IKT9DDL5",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.7403,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "FUC2W91Z1ST1",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.5333,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "DJ6LSHVMARFZ",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6905,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "EZ9KHL00QARW",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.2687,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "ZL0LHHRPZTMS",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.5952,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "FGZ3PPS0R7QV",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.7126,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "13WWL1JPM3YY",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6462,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "Y07I4O1QBRX6",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.7241,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "B2F31N6EFHVR",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.4458,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "R3AOYKR5Z1Q4",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.75,
+      "dev1000_enemies": [
+        "TEST_SUBJECT"
+      ]
+    },
+    {
+      "seed": "C2SGGAEB2SGK",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.7013,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "B2RGW4FFMJNA",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.4842,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "QGZPPE2WSHF9",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6533,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "IMBS6C7558JI",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.2597,
+      "dev1000_enemies": [
+        "AEONGLASS"
+      ]
+    },
+    {
+      "seed": "BWIYGCGAG1W6",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6265,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "4QQX9IDRIYH1",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.2099,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "VHAYBU581KKZ",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.5652,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "F0JBOPEDL86H",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.3247,
+      "dev1000_enemies": [
+        "QUEEN"
+      ]
+    },
+    {
+      "seed": "J35468VJZY3G",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6838,
+      "dev1000_enemies": null
+    },
+    {
+      "seed": "2H2BYD7KA7UW",
+      "stratum": "loss",
+      "dev1000_win": false,
+      "dev1000_boss_b_hp": 0.6623,
+      "dev1000_enemies": [
+        "QUEEN",
+        "TORCH_HEAD_AMALGAM"
+      ]
+    },
+    {
+      "seed": "W3F8M259VPX1",
+      "stratum": "win_lowhp",
+      "dev1000_win": true,
+      "dev1000_boss_b_hp": 0.6842,
+      "dev1000_enemies": null
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "n_cases": 24,
+  "reached": 24,
+  "greedy_losses": 24,
+  "oracle_rescued": 16,
+  "oracle_rescue_rate_among_losses": 0.6667,
+  "implied_full_dev1000_ceiling_pp": 5.33,
+  "rescued_details": [
+    {
+      "seed": "KXA8312RJQWA",
+      "floor": 46,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "RAIN_SHOT",
+        "MOURNING_BLOW",
+        "LOCKED_IN"
+      ],
+      "pwin_at_offer": 0.8758
+    },
+    {
+      "seed": "FGZ3PPS0R7QV",
+      "floor": 44,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "RAIN_SHOT",
+        "SONG_PATH",
+        "NOCK"
+      ],
+      "pwin_at_offer": 0.5283
+    },
+    {
+      "seed": "F0JBOPEDL86H",
+      "floor": 44,
+      "greedy": "WAH_CHO",
+      "winning_alts": [
+        "BOW_SMACK",
+        "HEAVY_SHOT"
+      ],
+      "pwin_at_offer": 0.7476
+    },
+    {
+      "seed": "DP33PE2QTQH0",
+      "floor": 45,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "ECSTASY"
+      ],
+      "pwin_at_offer": 0.1023
+    },
+    {
+      "seed": "71K00YF3FPJY",
+      "floor": 46,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "BLOT_OUT_THE_SKY",
+        "VIOLENT_CHORD"
+      ],
+      "pwin_at_offer": 0.4003
+    },
+    {
+      "seed": "JCZMWQ4PF2EW",
+      "floor": 44,
+      "greedy": "WAH_CHO_KI",
+      "winning_alts": [
+        "BRIGHTEN_UP"
+      ],
+      "pwin_at_offer": 0.7506
+    },
+    {
+      "seed": "YXH5274LX1K3",
+      "floor": 44,
+      "greedy": "KI_HOP",
+      "winning_alts": [
+        "NOCK"
+      ],
+      "pwin_at_offer": 0.5252
+    },
+    {
+      "seed": "8RMTM5CBTJFA",
+      "floor": 45,
+      "greedy": "TUNE",
+      "winning_alts": [
+        "EXPLOSIVE_ARROWS"
+      ],
+      "pwin_at_offer": 0.4268
+    },
+    {
+      "seed": "443HTC8GVBXW",
+      "floor": 46,
+      "greedy": "CHO_READY",
+      "winning_alts": [
+        "RAIN_SHOT"
+      ],
+      "pwin_at_offer": 0.3398
+    },
+    {
+      "seed": "PH82AYBX27VO",
+      "floor": 44,
+      "greedy": "VIOLENT_CHORD",
+      "winning_alts": [
+        "CHO_READY"
+      ],
+      "pwin_at_offer": 0.8741
+    },
+    {
+      "seed": "10YMC4J76XYJ",
+      "floor": 44,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "SORROWFUL_STRIKE",
+        "RAIN_SHOT"
+      ],
+      "pwin_at_offer": 0.9305
+    },
+    {
+      "seed": "SDSRFJZEMNT5",
+      "floor": 46,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "KI_WHIP",
+        "JEST",
+        "PUNCH_OF_JOY"
+      ],
+      "pwin_at_offer": 0.9482
+    },
+    {
+      "seed": "JAHF77CS017A",
+      "floor": 45,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "KI_HOP"
+      ],
+      "pwin_at_offer": 0.5631
+    },
+    {
+      "seed": "X4YLZAPA617O",
+      "floor": 44,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "HEAVY_SHOT",
+        "RECALL"
+      ],
+      "pwin_at_offer": 0.8322
+    },
+    {
+      "seed": "WJVJ7HHNH018",
+      "floor": 46,
+      "greedy": "STEADY_CADENCE",
+      "winning_alts": [
+        "UPROOT"
+      ],
+      "pwin_at_offer": 0.4816
+    },
+    {
+      "seed": "FUC2W91Z1ST1",
+      "floor": 45,
+      "greedy": "SKIP",
+      "winning_alts": [
+        "WAH_HAMMER",
+        "QUICK_SHOT",
+        "RECALL"
+      ],
+      "pwin_at_offer": 0.9669
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "n": 160,
+  "arms": {
+    "plan_fixed_0": {
+      "wins": 138,
+      "win_rate": 0.8625,
+      "lift_pp_vs_fixed0": 0.0,
+      "rescued": 0,
+      "hurt": 0,
+      "mcnemar_exact": 1.0,
+      "plan_switches_total": 0,
+      "plan_ban_actions_masked": 0
+    },
+    "plan_select_pwin_h002": {
+      "wins": 138,
+      "win_rate": 0.8625,
+      "lift_pp_vs_fixed0": 0.0,
+      "rescued": 0,
+      "hurt": 0,
+      "mcnemar_exact": 1.0,
+      "plan_switches_total": 6,
+      "plan_ban_actions_masked": 59
+    },
+    "plan_fixed_1": {
+      "wins": 134,
+      "win_rate": 0.8375,
+      "lift_pp_vs_fixed0": -2.5,
+      "rescued": 12,
+      "hurt": 16,
+      "mcnemar_exact": 0.5716,
+      "plan_switches_total": 0,
+      "plan_ban_actions_masked": 2806
+    }
+  }
+}

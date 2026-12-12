@@ -1,0 +1,307 @@
+{
+  "idx": 283,
+  "seed": "CTN15G7AG017",
+  "targets": [
+    "act1_elite",
+    "act1_boss",
+    "act2_elite",
+    "act2_boss",
+    "act3_elite",
+    "boss_b"
+  ],
+  "pwin_lo": 0.05,
+  "pwin_hi": 0.96,
+  "target_pwin_hi": {
+    "act1_elite": 0.72,
+    "act1_boss": 0.82,
+    "act2_elite": 0.78,
+    "act2_boss": 0.9,
+    "act3_elite": 0.82,
+    "boss_b": 0.96
+  },
+  "max_searches_per_turn": 2,
+  "greedy": {
+    "win": false,
+    "act": 1,
+    "floor": 17,
+    "bosses_won": 0,
+    "room": "Boss",
+    "death_stage": "act1_boss",
+    "decisions": 192,
+    "seconds": 7.8544,
+    "target_entry_hp": {
+      "act1_elite": 0.7586,
+      "act1_boss": 0.4138
+    },
+    "target_exit_hp": {
+      "act1_elite": 0.1609,
+      "act1_boss": 0.0
+    },
+    "target_won": {
+      "act1_elite": true,
+      "act1_boss": false
+    },
+    "target_fights": [
+      {
+        "target": "act1_elite",
+        "combats_won": 5,
+        "entry_hp": 0.6234,
+        "exit_hp": 0.3896,
+        "won": true
+      },
+      {
+        "target": "act1_elite",
+        "combats_won": 6,
+        "entry_hp": 0.7586,
+        "exit_hp": 0.1609,
+        "won": true
+      },
+      {
+        "target": "act1_boss",
+        "combats_won": 8,
+        "entry_hp": 0.4138,
+        "exit_hp": 0.0,
+        "won": false
+      }
+    ]
+  },
+  "beam": {
+    "win": true,
+    "act": 3,
+    "floor": 49,
+    "bosses_won": 4,
+    "room": "Boss",
+    "death_stage": "won",
+    "decisions": 889,
+    "seconds": 222.7886,
+    "target_entry_hp": {
+      "act1_elite": 0.7586,
+      "act1_boss": 0.4138,
+      "act2_elite": 0.3333,
+      "act2_boss": 0.6322,
+      "act3_elite": 0.7586,
+      "boss_b": 0.8621
+    },
+    "target_exit_hp": {
+      "act1_elite": 0.1609,
+      "act1_boss": 0.2759,
+      "act2_elite": 0.3333,
+      "act2_boss": 0.1264,
+      "act3_elite": 0.7586,
+      "boss_b": 0.0
+    },
+    "target_won": {
+      "act1_elite": true,
+      "act1_boss": true,
+      "act2_elite": true,
+      "act2_boss": true,
+      "act3_elite": true,
+      "boss_b": true
+    },
+    "target_fights": [
+      {
+        "target": "act1_elite",
+        "combats_won": 5,
+        "entry_hp": 0.6234,
+        "exit_hp": 0.3896,
+        "won": true
+      },
+      {
+        "target": "act1_elite",
+        "combats_won": 6,
+        "entry_hp": 0.7586,
+        "exit_hp": 0.1609,
+        "won": true
+      },
+      {
+        "target": "act1_boss",
+        "combats_won": 8,
+        "entry_hp": 0.4138,
+        "exit_hp": 0.2759,
+        "won": true
+      },
+      {
+        "target": "act2_elite",
+        "combats_won": 10,
+        "entry_hp": 0.8276,
+        "exit_hp": 0.2874,
+        "won": true
+      },
+      {
+        "target": "act2_elite",
+        "combats_won": 12,
+        "entry_hp": 0.8851,
+        "exit_hp": 0.5172,
+        "won": true
+      },
+      {
+        "target": "act2_elite",
+        "combats_won": 14,
+        "entry_hp": 0.3333,
+        "exit_hp": 0.3333,
+        "won": true
+      },
+      {
+        "target": "act2_boss",
+        "combats_won": 15,
+        "entry_hp": 0.6322,
+        "exit_hp": 0.1264,
+        "won": true
+      },
+      {
+        "target": "act3_elite",
+        "combats_won": 19,
+        "entry_hp": 0.908,
+        "exit_hp": 0.7586,
+        "won": true
+      },
+      {
+        "target": "act3_elite",
+        "combats_won": 20,
+        "entry_hp": 0.7586,
+        "exit_hp": 0.7586,
+        "won": true
+      },
+      {
+        "target": "boss_b",
+        "combats_won": 22,
+        "entry_hp": 0.8621,
+        "exit_hp": 0.0,
+        "won": true
+      }
+    ],
+    "turns_searched": 52,
+    "searches_by_target": {
+      "act1_elite": 13,
+      "act1_boss": 10,
+      "act2_elite": 24,
+      "act2_boss": 20,
+      "act3_elite": 16,
+      "boss_b": 12
+    },
+    "searches_by_idx": {
+      "1": 52,
+      "2": 43
+    },
+    "overrides_count": 7,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 195.1637,
+    "overrides": [
+      {
+        "target": "act1_boss",
+        "turn": 2,
+        "search_idx": 1,
+        "step": 162,
+        "cur_pwin": 0.54795,
+        "dpwin": 0.09635,
+        "dval": 0.12066,
+        "greedy_leaf_pwin": 0.44559,
+        "beam_leaf_pwin": 0.54195,
+        "beam_seq_len": 3,
+        "greedy_seq_len": 4,
+        "first_diff_idx": 0,
+        "best_stop_reason": "end_turn",
+        "beam_s": 1.319
+      },
+      {
+        "target": "act1_boss",
+        "turn": 4,
+        "search_idx": 1,
+        "step": 171,
+        "cur_pwin": 0.71223,
+        "dpwin": 0.06725,
+        "dval": 0.09288,
+        "greedy_leaf_pwin": 0.66901,
+        "beam_leaf_pwin": 0.73626,
+        "beam_seq_len": 4,
+        "greedy_seq_len": 9,
+        "first_diff_idx": 1,
+        "best_stop_reason": "stoch:card_generated",
+        "beam_s": 4.0116
+      },
+      {
+        "target": "act2_elite",
+        "turn": 2,
+        "search_idx": 2,
+        "step": 372,
+        "cur_pwin": 0.67233,
+        "dpwin": 0.05649,
+        "dval": 0.06631,
+        "greedy_leaf_pwin": 0.65461,
+        "beam_leaf_pwin": 0.71111,
+        "beam_seq_len": 1,
+        "greedy_seq_len": 7,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:draw_pile_changed",
+        "beam_s": 1.7475
+      },
+      {
+        "target": "act3_elite",
+        "turn": 3,
+        "search_idx": 2,
+        "step": 652,
+        "cur_pwin": 0.58936,
+        "dpwin": 0.05403,
+        "dval": 0.04537,
+        "greedy_leaf_pwin": 0.56127,
+        "beam_leaf_pwin": 0.6153,
+        "beam_seq_len": 4,
+        "greedy_seq_len": 7,
+        "first_diff_idx": 1,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 3.1199
+      },
+      {
+        "target": "act3_elite",
+        "turn": 4,
+        "search_idx": 1,
+        "step": 695,
+        "cur_pwin": 0.77046,
+        "dpwin": 0.0541,
+        "dval": 0.04955,
+        "greedy_leaf_pwin": 0.70788,
+        "beam_leaf_pwin": 0.76198,
+        "beam_seq_len": 2,
+        "greedy_seq_len": 9,
+        "first_diff_idx": 1,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 2.242
+      },
+      {
+        "target": "boss_b",
+        "turn": 2,
+        "search_idx": 1,
+        "step": 830,
+        "cur_pwin": 0.74466,
+        "dpwin": 0.07645,
+        "dval": 0.0876,
+        "greedy_leaf_pwin": 0.58851,
+        "beam_leaf_pwin": 0.66496,
+        "beam_seq_len": 3,
+        "greedy_seq_len": 6,
+        "first_diff_idx": 1,
+        "best_stop_reason": "stoch:card_generated",
+        "beam_s": 1.9059
+      },
+      {
+        "target": "boss_b",
+        "turn": 3,
+        "search_idx": 1,
+        "step": 835,
+        "cur_pwin": 0.54141,
+        "dpwin": 0.0629,
+        "dval": 0.08513,
+        "greedy_leaf_pwin": 0.5166,
+        "beam_leaf_pwin": 0.5795,
+        "beam_seq_len": 1,
+        "greedy_seq_len": 5,
+        "first_diff_idx": 0,
+        "best_stop_reason": "stoch:card_drawn",
+        "beam_s": 1.0357
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

@@ -1,0 +1,48 @@
+{
+  "seed": "B2F31N6EFHVR",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.4458,
+  "boss_b_entry_pwin": 0.9752,
+  "turns_searched": 1,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [
+    {
+      "turn": 8,
+      "step": 992,
+      "cur_pwin": 0.945,
+      "n_finalists": 8,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 0,
+      "best_stop_reason": "stoch:card_drawn",
+      "greedy_seq_len": 4,
+      "beam_seq_len": 2,
+      "greedy_leaf_pwin": 0.82319,
+      "beam_leaf_pwin": 0.82409,
+      "dpwin": 0.00091,
+      "k1_se": 0.00055,
+      "k1_t": 1.665,
+      "k1_pos_tie_neg": [
+        3,
+        3,
+        0
+      ],
+      "dval": 0.00079,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 5,
+        "LOSS": 1
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 5,
+        "LOSS": 1
+      },
+      "greedy_leaf_hp": 0.3313,
+      "beam_leaf_hp": 0.3313,
+      "beam_s": 1.878
+    }
+  ],
+  "seconds": 31.98
+}

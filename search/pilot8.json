@@ -1,0 +1,26 @@
+{
+ "name": "FOOL-final-search-dev-pilot8",
+ "seeds": [
+  "N2FFQQAQCD09",
+  "MRWNPJM6MC2N",
+  "AM648CUVLWEH",
+  "39J6CT0UWH1B",
+  "MHBM14959KA8",
+  "49FUHEQKUY2N",
+  "MT7AEHD2TPWK",
+  "3ZL7FZP3PRCH"
+ ],
+ "lineups": [
+  "FOOL"
+ ],
+ "ascensions": [
+  10
+ ],
+ "created": "2026-11-22 18:55:18",
+ "generator": {
+  "source": "pcg64",
+  "rng_seed": 2026112304,
+  "base_300": "FOOL-a10.json",
+  "note": "accelerate-90-1123 item #4: 300 strack seeds + 700 fresh disjoint dev seeds (0 overlap with any formal/holdout/accept panel)"
+ }
+}

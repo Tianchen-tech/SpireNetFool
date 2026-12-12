@@ -1,0 +1,24 @@
+# Never commit game files, weights, archives, or local environments
+host_game/
+build/
+checkpoints/
+*.pt
+*.dll
+*.pck
+*.tar.gz
+*.npz
+
+# Local tooling and caches
+.venv/
+.tools/
+.claude/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw runtime logs, claims, and binary distillation shards
+**/logs/
+**/shards/
+*.claim
+*.tmp

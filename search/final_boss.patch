@@ -1,0 +1,73 @@
+--- a/py/spire/actor.py
++++ b/py/spire/actor.py
+@@ -1970,7 +1970,9 @@
+                     env.cycle.fork().observe(frame, samples[i], extra_bans=plan_bans)
+                 continue
+             # Snapshot trackers before observe() when a macro neighbour fork may fire after inference.
+-            if nb_snap and env.kid is None and is_neighbour_candidate(frame):
++            final_search = getattr(self.override, "final_boss_search", None)
++            if ((nb_snap and env.kid is None and is_neighbour_candidate(frame))
++                    or (final_search is not None and final_search.snapshot_needed(env, frame))):
+                 env._pre_hist = None if env.history is None else env.history.fork()
+                 env._pre_cyc = None if env.cycle is None else env.cycle.fork()
+             else:
+@@ -2460,6 +2462,13 @@
+             scores = logits[i - lo, :f.n_actions]
+             assert int(np.argmax(scores)) == int(actions[i - lo]), "override needs greedy scores"
+             a = self.override(env.env_id, f, b.samples[i], scores, banned)
++            final_search = getattr(self.override, "final_boss_search", None)
++            if final_search is not None and env._pre_cyc is not None:
++                greedy = int(actions[i - lo])
++                assert a is None or a == greedy, "final search expects the baseline habit"
++                a = final_search.choose(env, f, scores, greedy)
++                if a != greedy:
++                    self.override.last[env.env_id] = (f.episode_id, f.step_id, greedy, a, "final_search")
+             if a is not None:
+                 assert 0 <= a < f.n_actions and a not in banned and np.isfinite(scores[a]), (a, f.n_actions, banned)
+                 actions[i - lo] = a
+--- a/py/spire/habit_eval.py
++++ b/py/spire/habit_eval.py
+@@ -1934,6 +1934,7 @@
+     ap.add_argument("--specialist-rules-mode", choices=("free", "mask", "teach"), default=None,
+                     help="optional rules_mode override for --specialist-checkpoint (default: auto-aligned with --removal-rule / --rules-mode)")
+     ap.add_argument("--out", type=Path, required=True)
++    ap.add_argument("--final-boss-search", action="store_true", help="Fool A10 low-HP final boss rollouts")
+     a = ap.parse_args(argv)
+     assert 1 <= a.envs <= 16
+     assert a.plan_slots >= 0
+@@ -2122,6 +2123,8 @@
+ 
+     def on_job(env_id: int, job: EpisodeJob | None) -> None:
+         eval_override.on_job(env_id, job)
++        if search is not None:
++            search.reset(env_id)
+         plan_ctl.on_job(env_id, job)
+         if dual_ctl is not None:
+             dual_ctl.on_job(env_id, job)
+@@ -2217,7 +2220,17 @@
+         f"v{version}-dual-v{spec_version}-{a.habit.replace(':', '')}"
+         if dual_ctl is not None else f"v{version}-{a.habit.replace(':', '')}"
+     )
++    search = None
+     try:
++        if a.final_boss_search:
++            from .final_boss_search import FinalBossSearch
++            if not (a.habit == "baseline" and a.plan_fixed == 0 and not dual_active and not a.plan_commit and not random_ban_active
++                    and a.envs == 1 and "--search" in spec.command and version == 255133
++                    and panel.lineups == ("FOOL",) and panel.ascensions == (10,)):
++                raise ValueError("Search expects a single-environment Fool A10 baseline with plan 0 and a search host")
++            search = FinalBossSearch(hosts, net, tok, a.device, version, a.out)
++            override.final_boss_search = search
++            info["final_boss_search"] = True
+         result, path = evaluate(
+             panel, eval_policy, eval_tok, eval_hosts, tag=eval_tag,
+             policy_info=info, out_dir=a.out, hosts_info=a.host_config, max_batch=a.envs,
+@@ -2227,6 +2240,8 @@
+             episode_extra=(dual_ctl.episode_telemetry if dual_ctl is not None else None),
+         )
+     finally:
++        if search is not None:
++            search.close()
+         eval_policy.close()
+         for h in hosts:
+             h.close()

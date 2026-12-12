@@ -1,0 +1,108 @@
+{
+  "seed": "A5JXS0C1JCAH",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.6742,
+  "boss_b_entry_pwin": 0.849,
+  "turns_searched": 3,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [
+    {
+      "turn": 1,
+      "step": 638,
+      "cur_pwin": 0.849,
+      "n_finalists": 8,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 1,
+      "best_stop_reason": "end_turn",
+      "greedy_seq_len": 4,
+      "beam_seq_len": 4,
+      "greedy_leaf_pwin": 0.86483,
+      "beam_leaf_pwin": 0.87461,
+      "dpwin": 0.00978,
+      "k1_se": 0.0056,
+      "k1_t": 1.748,
+      "k1_pos_tie_neg": [
+        5,
+        0,
+        1
+      ],
+      "dval": 0.02324,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.6742,
+      "beam_leaf_hp": 0.573,
+      "beam_s": 2.217
+    },
+    {
+      "turn": 2,
+      "step": 642,
+      "cur_pwin": 0.923,
+      "n_finalists": 8,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 2,
+      "best_stop_reason": "stoch:draw_pile_changed",
+      "greedy_seq_len": 3,
+      "beam_seq_len": 4,
+      "greedy_leaf_pwin": 0.93148,
+      "beam_leaf_pwin": 0.93801,
+      "dpwin": 0.00652,
+      "k1_se": 0.00966,
+      "k1_t": 0.674,
+      "k1_pos_tie_neg": [
+        3,
+        0,
+        3
+      ],
+      "dval": 0.00946,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.4494,
+      "beam_leaf_hp": 0.4157,
+      "beam_s": 2.092
+    },
+    {
+      "turn": 3,
+      "step": 645,
+      "cur_pwin": 0.9458,
+      "n_finalists": 4,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 8,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.96423,
+      "beam_leaf_pwin": 0.96423,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.4494,
+      "beam_leaf_hp": 0.4494,
+      "beam_s": 1.208
+    }
+  ],
+  "seconds": 25.7
+}

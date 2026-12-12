@@ -1,0 +1,109 @@
+{
+  "full_panel": {
+    "reached": 1000,
+    "run_losses": 166
+  },
+  "bosses_in_order": [
+    {
+      "entered": 989,
+      "died_here": 39
+    },
+    {
+      "entered": 936,
+      "died_here": 15
+    },
+    {
+      "entered": 916,
+      "died_here": 15
+    },
+    {
+      "entered": 901,
+      "died_here": 67
+    }
+  ],
+  "final_entry_hp": {
+    "<50%": {
+      "reached": 102,
+      "run_losses": 35
+    },
+    "50–<75%": {
+      "reached": 253,
+      "run_losses": 21
+    },
+    "75–100%": {
+      "reached": 546,
+      "run_losses": 11
+    }
+  },
+  "medians": {
+    "won_final": {
+      "hp_before_A": 1.0,
+      "hp_before_B": 0.8235,
+      "within_run_hp_drop": 0.15345000000000003,
+      "deck_at_A": 31.0
+    },
+    "lost_final": {
+      "hp_before_A": 1.0,
+      "hp_before_B": 0.4783,
+      "within_run_hp_drop": 0.48050000000000004,
+      "deck_at_A": 31
+    }
+  },
+  "final_hp_by_original_panel_half": [
+    {
+      "<50%": {
+        "reached": 51,
+        "run_losses": 20
+      },
+      "50–<75%": {
+        "reached": 127,
+        "run_losses": 12
+      },
+      "75–100%": {
+        "reached": 263,
+        "run_losses": 5
+      }
+    },
+    {
+      "<50%": {
+        "reached": 51,
+        "run_losses": 15
+      },
+      "50–<75%": {
+        "reached": 126,
+        "run_losses": 9
+      },
+      "75–100%": {
+        "reached": 283,
+        "run_losses": 6
+      }
+    }
+  ],
+  "started_A_at_least_75_then_B_below_50": {
+    "reached": 87,
+    "run_losses": 32
+  },
+  "potions_held_at_end_boss_deaths": {
+    "0": 135,
+    "2": 1
+  },
+  "act3_door_card_screen": {
+    "cards_tested": 52,
+    "BH_5pct_hits": [
+      {
+        "card": "HOBBLING_SHOT",
+        "p": 0.000452144514208851,
+        "held": [
+          30,
+          505
+        ],
+        "absent": [
+          52,
+          411
+        ],
+        "runs_offered_before_floor48": 425,
+        "runs_picked_when_offered": 402
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "seed": "DJ6LSHVMARFZ",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.6905,
+  "boss_b_entry_pwin": 0.98,
+  "turns_searched": 0,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [],
+  "seconds": 25.52
+}

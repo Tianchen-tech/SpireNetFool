@@ -1,0 +1,156 @@
+diff --git a/host/SpireHost.Obs/Protocol/ProtocolServer.cs b/host/SpireHost.Obs/Protocol/ProtocolServer.cs
+index 4941f68..c09ac4e 100644
+--- a/host/SpireHost.Obs/Protocol/ProtocolServer.cs
++++ b/host/SpireHost.Obs/Protocol/ProtocolServer.cs
+@@ -362,10 +362,12 @@ public sealed class ProtocolServer : IPolicy, IEpisodeObserver
+         // Bits 14-18: independent Calc truth-fix flags (CalcTainted, CalcWitheringPresence, CalcSteamEruption, CalcFoolDoubleBlock, CalcFoolStretchOnce).
+         // Bits 19-23: independent calc3 truth-fix flags (CalcReplayPowers, CalcOnceModifiers, CalcBlockAndLethalGuards, CalcNecroRegentTruth, CalcClassTruthMisc).
+         // Bit 24: Calc4Truth (SandpitPower lethal, EOT AoE deduction, PublicV2 truth, STRUCT_REF EventLoseRelic/EventGainRelic).
++        // SpireNetFool: bits 25 Calc5Truth and 26 Calc6Truth (encoders ObsEncoder.Calc5.cs / ObsEncoder.Calc6.cs from SpireAdvisor's
++        // HostSrc; the SpireNet v2.2 FOOL checkpoint plays with actor_reset_flags 134216475, which sets both).
+         int definedFlags = (c.NSeats > 1 ? 0xFF : 0x3F) | ResetFlag.Forecast | ResetFlag.Calc | ResetFlag.KnownDrawPositions | ResetFlag.StructuredRefs | ResetFlag.PublicInputsV2
+             | ResetFlag.CalcTainted | ResetFlag.CalcWitheringPresence | ResetFlag.CalcSteamEruption | ResetFlag.CalcFoolDoubleBlock | ResetFlag.CalcFoolStretchOnce
+             | ResetFlag.CalcReplayPowers | ResetFlag.CalcOnceModifiers | ResetFlag.CalcBlockAndLethalGuards | ResetFlag.CalcNecroRegentTruth | ResetFlag.CalcClassTruthMisc
+-            | ResetFlag.Calc4Truth;
++            | ResetFlag.Calc4Truth | ResetFlag.Calc5Truth | ResetFlag.Calc6Truth;
+         if ((c.Flags & ~definedFlags) != 0)
+         {
+             why = "RESET flags 0x" + c.Flags.ToString("X") + " contain undefined bits";
+diff --git a/py/spire/actor.py b/py/spire/actor.py
+index 8db6eed..bed4586 100644
+--- a/py/spire/actor.py
++++ b/py/spire/actor.py
+@@ -123,7 +123,8 @@ from .history import PublicHistory
+ from .critic import crit_width, empty_crit, side_batch, truncated
+ from .learner import FileWeightSource, WeightSource
+ from .metrics import LONG_EPISODE_DECISIONS, ActionStats, EpisodeRecord, StageClock, canonical_lineup, percentiles
+-from .model import GraphRunner, PinnedState, SpireNet, import_weights, packed_layout, packed_views
++from .model import (GraphRunner, PinnedState, SpireNet, batch_fast_flags_from_encoded,
++                    batch_fast_flags_from_samples, import_weights, packed_layout, packed_views)
+ from .pipes import PipeMux, PosixPipeMux
+ from .proto import Frame, ProtocolError, ResetCmd, parse_frame
+ from .rewards import Facts, frame_facts
+@@ -745,7 +746,9 @@ class TorchPolicy:
+         cap = self._caps.get(key)
+         if cap is None or not cap.fits(need):
+             if cap is not None:
+-                self.runner.graphs.pop(cap, None)
++                # SpireNetFool: the overlaid GraphRunner keys its graphs by (shape, fast-path flags)
++                for k in [k for k in self.runner.graphs if k == cap or (isinstance(k, tuple) and k[0] == cap)]:
++                    del self.runner.graphs[k]
+                 self._staging.pop(cap, None)
+             cap = need if cap is None else BatchShape(*(max(a, b) for a, b in zip(cap.astuple(), need.astuple())))
+             self._caps[key] = cap
+@@ -798,8 +801,9 @@ class TorchPolicy:
+                 "_out": torch.empty((shape.batch, shape.actions + self._n_out), dtype=torch.float32, pin_memory=True)}
+             for k, v in batch.items():
+                 stage[k].copy_(v)
++            flags = batch_fast_flags_from_samples(samples, self.tok.layout)  # SpireNetFool: see _launch_encoded
+             t1 = time.perf_counter_ns()
+-            out = self.runner.run({k: stage[k] for k in batch}, shape, n, clone=False)
++            out = self.runner.run({k: stage[k] for k in batch}, shape, n, clone=False, flags=flags)
+             host = stage["_out"][:n]
+             lv_t = [out["logits"], out["value"][:, None]]
+             if self.critic:
+@@ -886,8 +890,13 @@ class TorchPolicy:
+         crit_b = self._crit_rows(crit, n, shape.batch)
+         if crit_b is not None:
+             stage["_np"]["crit"][:] = crit_b
++        # SpireNetFool: hand the runner this batch's fast-path flags (computed on the CPU from the encoded rows).
++        # Called without them, the overlaid GraphRunner gets FULL_FAST_FLAGS, which it treats as the rare CRYSTAL
++        # case and runs eagerly, so a network with a crystal module (the v2.2 FOOL checkpoint has one) never uses
++        # its CUDA graphs. The flags only skip work that is zero for the batch.
++        flags = batch_fast_flags_from_encoded(enc, lo, hi, self.tok.layout)
+         t1 = time.perf_counter_ns()
+-        dev = self.runner.run_packed(stage["_buf"], shape, n)  # (n, A + 1): logits | value (| vc), on the device
++        dev = self.runner.run_packed(stage["_buf"], shape, n, flags=flags)  # (n, A + 1): logits | value (| vc)
+         host = stage["_out"][:n]
+         host.copy_(dev, non_blocking=True)
+         ev = torch.cuda.Event()
+diff --git a/py/spire/gym.py b/py/spire/gym.py
+index b80c10e..59950d0 100644
+--- a/py/spire/gym.py
++++ b/py/spire/gym.py
+@@ -47,7 +47,7 @@ from .practice_config import ExplorerConfig
+ from .host import EpisodeStats, Host, HostCrashed, HostStateError, HostTimeout, Pending
+ from .pipes import EOF
+ from .proto import Frame, parse_frame
+-from .schema import CMD_MAGIC, FRAME_MAGIC, MAX_FRAME_BYTES_PUBLIC_V2, SCHEMA_VERSION, H, MsgType
++from .schema import CMD_MAGIC, FRAME_MAGIC, MAX_FRAME_BYTES_CALC6, SCHEMA_VERSION, H, MsgType
+ 
+ # =========================================================================== configuration
+ 
+@@ -737,7 +737,8 @@ class GymPool:
+         pos = 0
+         while len(buf) - pos >= 4:
+             (n,) = _LEN.unpack_from(buf, pos)
+-            assert n <= MAX_FRAME_BYTES_PUBLIC_V2, f"child message of {n} bytes"
++            # SpireNetFool: Calc5 / Calc6 trailers (see spire.pipes); SpireNet v2.2 used MAX_FRAME_BYTES_PUBLIC_V2
++            assert n <= MAX_FRAME_BYTES_CALC6, f"child message of {n} bytes"
+             if len(buf) - pos - 4 < n:
+                 break
+             self._message(conn, bytes(buf[pos + 4:pos + 4 + n]))
+diff --git a/py/spire/pipes.py b/py/spire/pipes.py
+index d9606bb..4018385 100644
+--- a/py/spire/pipes.py
++++ b/py/spire/pipes.py
+@@ -41,7 +41,9 @@ import time
+ from typing import Any, Callable
+ 
+ from .proto import ProtocolError
+-from .schema import MAX_FRAME_BYTES_PUBLIC_V2
++# SpireNetFool: frames of the v2.2 FOOL checkpoint carry the Calc5 / Calc6 trailers (RESET bits 25 and 26), so a
++# message can be up to MAX_FRAME_BYTES_CALC6 bytes; SpireNet v2.2 capped it at MAX_FRAME_BYTES_PUBLIC_V2.
++from .schema import MAX_FRAME_BYTES_CALC6
+ 
+ if sys.platform == "win32":
+     import _overlapped  # type: ignore[import-not-found]
+@@ -139,7 +141,7 @@ class PipeConn:
+ class PipeMux:
+     """Completion port shared by the pipe connections of one actor thread."""
+ 
+-    def __init__(self, max_bytes: int = MAX_FRAME_BYTES_PUBLIC_V2, *, auto_close: bool = True,
++    def __init__(self, max_bytes: int = MAX_FRAME_BYTES_CALC6, *, auto_close: bool = True,
+                  native: bool | None = None) -> None:
+         """``native``: use ``spire._pipemux`` (default: when built, unless ``SPIRE_PIPEMUX=python``);
+         ``True`` requires it."""
+@@ -514,7 +516,7 @@ class PosixPipeMux:
+     Writes are blocking (one command per host in flight; commands are far below the pipe buffer); EOF on
+     the host's stdout ends the connection like a closed named pipe."""
+ 
+-    def __init__(self, max_bytes: int = MAX_FRAME_BYTES_PUBLIC_V2, *, auto_close: bool = True) -> None:
++    def __init__(self, max_bytes: int = MAX_FRAME_BYTES_CALC6, *, auto_close: bool = True) -> None:
+         import select
+         if not hasattr(select, "epoll"):
+             raise OSError("PosixPipeMux needs Linux epoll")
+diff --git a/py/spire/tactical_mech.py b/py/spire/tactical_mech.py
+index 4d56266..b2cedc7 100644
+--- a/py/spire/tactical_mech.py
++++ b/py/spire/tactical_mech.py
+@@ -165,6 +165,8 @@ def load_localization_tables(extra_path: str | Path | None = None) -> dict[str,
+     env_game = os.environ.get("SPIREHOST_GAME_DIR")
+     if env_game:
+         candidates.append(Path(env_game) / "fair-localization-eng.json")
++    # SpireNetFool: SpireNet v2.2 also looked in the repository's host/game (written by host/tools/prepare_game_dir.py)
++    candidates.append(Path(__file__).resolve().parents[2] / "host" / "game" / "fair-localization-eng.json")
+     alt_dir = Path(__file__).resolve().parents[3]
+     candidates.extend([
+         Path("/workspace/sts2/host/game-v01140/fair-localization-eng.json"),
+@@ -190,6 +192,17 @@ def load_localization_tables(extra_path: str | Path | None = None) -> dict[str,
+     return {}
+ 
+ 
++def require_localization_tables() -> None:
++    """Real runs of a model with ``tactical_mech``: stop when the localisation bundle is missing. Without it the power
++    tags would be parsed from catalog text only and the network would get inputs it was not trained on.
++
++    SpireNetFool: restored from SpireNet v2.2 (spire.evalpanel and spire.train import it; SpireAdvisor dropped it)."""
++    if not load_localization_tables():
++        raise FileNotFoundError(
++            "fair-localization-eng.json not found: run host/tools/prepare_game_dir.py (it writes host/game/), or set "
++            "SPIREHOST_GAME_DIR / SPIREHOST_LOCALIZATION for this process")
++
++
+ def parse_power_mech(name: str, rec: Mapping[str, Any] | None, loc_text: str = "") -> np.ndarray:
+     """Parse one power vocab name + catalog entry + localization text into 20 semantic flags."""
+     vec = np.zeros(N_POWER_MECH, dtype=np.float32)

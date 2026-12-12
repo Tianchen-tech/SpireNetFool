@@ -1,0 +1,66 @@
+{
+  "n": 64,
+  "off_wins": 47,
+  "on_wins": 47,
+  "lift_pp": 0.0,
+  "rescued": 7,
+  "hurt": 7,
+  "mcnemar_exact": 1.0,
+  "rescued_seeds": [
+    "LRMFAY09Z6KH",
+    "8M6ND6ZL76BC",
+    "NE0Q7RR85G4A",
+    "IMBS6C7558JI",
+    "WENH0EST7TOM",
+    "KR6EHC01SBBE",
+    "P85S8TYPUQM6"
+  ],
+  "hurt_seeds": [
+    "B09B1GP59CG0",
+    "GQRFCZ3CKX6N",
+    "HTIR1SH17ARQ",
+    "UHFMYK1L18LN",
+    "UHQENR8YG4B1",
+    "TAU9L5433XEP",
+    "EROI9H6EHJVK"
+  ],
+  "mean_seconds": 66.74,
+  "total_probes": 3211,
+  "total_overrides": 380,
+  "total_fork_refused": 85,
+  "total_child_aborts": 0,
+  "by_kind": {
+    "CARD_REWARD": {
+      "probed": 1703,
+      "pwin_disagrees": 396,
+      "val_disagrees": 462,
+      "overridden": 199,
+      "dpwin_ge_001": 122,
+      "dpwin_ge_002": 54
+    },
+    "CARD_SELECT": {
+      "probed": 374,
+      "pwin_disagrees": 131,
+      "val_disagrees": 155,
+      "overridden": 47,
+      "dpwin_ge_001": 24,
+      "dpwin_ge_002": 8
+    },
+    "REST": {
+      "probed": 540,
+      "pwin_disagrees": 72,
+      "val_disagrees": 162,
+      "overridden": 24,
+      "dpwin_ge_001": 14,
+      "dpwin_ge_002": 3
+    },
+    "SHOP": {
+      "probed": 594,
+      "val_disagrees": 281,
+      "pwin_disagrees": 249,
+      "overridden": 110,
+      "dpwin_ge_001": 59,
+      "dpwin_ge_002": 18
+    }
+  }
+}

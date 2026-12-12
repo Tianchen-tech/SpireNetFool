@@ -1,0 +1,125 @@
+{
+  "idx": 818,
+  "seed": "8RGEW3WF66RW",
+  "targets": [
+    "act1_elite",
+    "act1_boss",
+    "act2_elite",
+    "act2_boss",
+    "act3_elite",
+    "boss_b"
+  ],
+  "pwin_lo": 0.05,
+  "pwin_hi": 0.96,
+  "target_pwin_hi": {
+    "act1_elite": 0.72,
+    "act1_boss": 0.82,
+    "act2_elite": 0.78,
+    "act2_boss": 0.9,
+    "act3_elite": 0.82,
+    "boss_b": 0.96
+  },
+  "max_searches_per_turn": 2,
+  "greedy": {
+    "win": false,
+    "act": 1,
+    "floor": 9,
+    "bosses_won": 0,
+    "room": "Elite",
+    "death_stage": "act1_elite",
+    "decisions": 87,
+    "seconds": 5.0605,
+    "target_entry_hp": {
+      "act1_elite": 0.5455
+    },
+    "target_exit_hp": {
+      "act1_elite": 0.0
+    },
+    "target_won": {
+      "act1_elite": false
+    },
+    "target_fights": [
+      {
+        "target": "act1_elite",
+        "combats_won": 2,
+        "entry_hp": 0.5844,
+        "exit_hp": 0.2468,
+        "won": true
+      },
+      {
+        "target": "act1_elite",
+        "combats_won": 3,
+        "entry_hp": 0.5455,
+        "exit_hp": 0.0,
+        "won": false
+      }
+    ]
+  },
+  "beam": {
+    "win": false,
+    "act": 1,
+    "floor": 12,
+    "bosses_won": 0,
+    "room": "Monster",
+    "death_stage": "act1_monster",
+    "decisions": 105,
+    "seconds": 25.695,
+    "target_entry_hp": {
+      "act1_elite": 0.5455
+    },
+    "target_exit_hp": {
+      "act1_elite": 0.0779
+    },
+    "target_won": {
+      "act1_elite": true
+    },
+    "target_fights": [
+      {
+        "target": "act1_elite",
+        "combats_won": 2,
+        "entry_hp": 0.5844,
+        "exit_hp": 0.2468,
+        "won": true
+      },
+      {
+        "target": "act1_elite",
+        "combats_won": 3,
+        "entry_hp": 0.5455,
+        "exit_hp": 0.0779,
+        "won": true
+      }
+    ],
+    "turns_searched": 11,
+    "searches_by_target": {
+      "act1_elite": 13
+    },
+    "searches_by_idx": {
+      "1": 11,
+      "2": 2
+    },
+    "overrides_count": 1,
+    "prefix_aborts": 0,
+    "aborts": 0,
+    "beam_total_s": 22.0939,
+    "overrides": [
+      {
+        "target": "act1_elite",
+        "turn": 2,
+        "search_idx": 1,
+        "step": 75,
+        "cur_pwin": 0.26436,
+        "dpwin": 0.14953,
+        "dval": 0.21976,
+        "greedy_leaf_pwin": 0.15949,
+        "beam_leaf_pwin": 0.30903,
+        "beam_seq_len": 3,
+        "greedy_seq_len": 3,
+        "first_diff_idx": 0,
+        "best_stop_reason": "end_turn",
+        "beam_s": 1.1306
+      }
+    ],
+    "abort_events": []
+  },
+  "zero_override_mismatch": false
+}

@@ -1,0 +1,628 @@
+{
+  "target": "act1_boss",
+  "n_seeds": 40,
+  "reached_target": 40,
+  "parity_vs_dev1000": 39,
+  "total_turns_searched": 414,
+  "total_turns_beam_differs": 171,
+  "total_turns_verified": 21,
+  "total_aborts": 0,
+  "mean_beam_s_per_turn": 9.345,
+  "mean_seconds_per_seed": 500.72,
+  "pearson_dpwin_vs_true_lift": 0.2763,
+  "verified_overall": {
+    "n": 21,
+    "mean_dpwin": 0.1355,
+    "mean_greedy_wr": 0.3631,
+    "det_prefix_lift_pp": 16.37,
+    "det_prefix_se_pp": 5.11,
+    "det_prefix_t": 3.2,
+    "det_better_tie_worse": [
+      14,
+      3,
+      4
+    ],
+    "first_step_lift_pp": 5.06,
+    "first_step_se_pp": 3.6,
+    "first_step_t": 1.41,
+    "first_better_tie_worse": [
+      7,
+      11,
+      3
+    ],
+    "mean_beam_s": 8.783,
+    "mean_verify_s": 455.757,
+    "seeds": 15,
+    "det_prefix_seed_lift_pp": 18.96,
+    "det_prefix_seed_se_pp": 5.73,
+    "det_prefix_seed_t": 3.31,
+    "seeds_better_tie_worse": [
+      10,
+      4,
+      1
+    ],
+    "det_prefix_fight_won_lift_pp": 21.13,
+    "det_prefix_fight_won_se_pp": 4.85,
+    "det_prefix_fight_won_t": 4.36,
+    "det_prefix_fight_hp_lift_pp": 3.96,
+    "det_prefix_fight_hp_se_pp": 1.5,
+    "det_prefix_fight_hp_t": 2.63,
+    "mean_greedy_fight_won": 0.4256
+  },
+  "verified_by_dpwin": {
+    "[0.002,0.01)": {
+      "n": 0
+    },
+    "[0.01,0.03)": {
+      "n": 0
+    },
+    "[0.03,0.10)": {
+      "n": 7,
+      "mean_dpwin": 0.069,
+      "mean_greedy_wr": 0.3214,
+      "det_prefix_lift_pp": 17.86,
+      "det_prefix_se_pp": 9.78,
+      "det_prefix_t": 1.83,
+      "det_better_tie_worse": [
+        5,
+        2,
+        0
+      ],
+      "first_step_lift_pp": 12.5,
+      "first_step_se_pp": 9.55,
+      "first_step_t": 1.31,
+      "first_better_tie_worse": [
+        3,
+        4,
+        0
+      ],
+      "mean_beam_s": 8.743,
+      "mean_verify_s": 405.193,
+      "seeds": 6,
+      "det_prefix_seed_lift_pp": 19.79,
+      "det_prefix_seed_se_pp": 11.34,
+      "det_prefix_seed_t": 1.74,
+      "seeds_better_tie_worse": [
+        4,
+        2,
+        0
+      ],
+      "det_prefix_fight_won_lift_pp": 18.75,
+      "det_prefix_fight_won_se_pp": 9.64,
+      "det_prefix_fight_won_t": 1.94,
+      "det_prefix_fight_hp_lift_pp": 3.44,
+      "det_prefix_fight_hp_se_pp": 2.17,
+      "det_prefix_fight_hp_t": 1.59,
+      "mean_greedy_fight_won": 0.3839
+    },
+    ">=0.10": {
+      "n": 14,
+      "mean_dpwin": 0.1688,
+      "mean_greedy_wr": 0.3839,
+      "det_prefix_lift_pp": 15.62,
+      "det_prefix_se_pp": 6.17,
+      "det_prefix_t": 2.53,
+      "det_better_tie_worse": [
+        9,
+        1,
+        4
+      ],
+      "first_step_lift_pp": 1.34,
+      "first_step_se_pp": 2.38,
+      "first_step_t": 0.56,
+      "first_better_tie_worse": [
+        4,
+        7,
+        3
+      ],
+      "mean_beam_s": 8.803,
+      "mean_verify_s": 481.039,
+      "seeds": 10,
+      "det_prefix_seed_lift_pp": 17.81,
+      "det_prefix_seed_se_pp": 5.89,
+      "det_prefix_seed_t": 3.02,
+      "seeds_better_tie_worse": [
+        7,
+        2,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 22.32,
+      "det_prefix_fight_won_se_pp": 5.7,
+      "det_prefix_fight_won_t": 3.92,
+      "det_prefix_fight_hp_lift_pp": 4.21,
+      "det_prefix_fight_hp_se_pp": 2.03,
+      "det_prefix_fight_hp_t": 2.08,
+      "mean_greedy_fight_won": 0.4464
+    }
+  },
+  "verified_by_stratum": {
+    "loss": {
+      "n": 21,
+      "mean_dpwin": 0.1355,
+      "mean_greedy_wr": 0.3631,
+      "det_prefix_lift_pp": 16.37,
+      "det_prefix_se_pp": 5.11,
+      "det_prefix_t": 3.2,
+      "det_better_tie_worse": [
+        14,
+        3,
+        4
+      ],
+      "first_step_lift_pp": 5.06,
+      "first_step_se_pp": 3.6,
+      "first_step_t": 1.41,
+      "first_better_tie_worse": [
+        7,
+        11,
+        3
+      ],
+      "mean_beam_s": 8.783,
+      "mean_verify_s": 455.757,
+      "seeds": 15,
+      "det_prefix_seed_lift_pp": 18.96,
+      "det_prefix_seed_se_pp": 5.73,
+      "det_prefix_seed_t": 3.31,
+      "seeds_better_tie_worse": [
+        10,
+        4,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 21.13,
+      "det_prefix_fight_won_se_pp": 4.85,
+      "det_prefix_fight_won_t": 4.36,
+      "det_prefix_fight_hp_lift_pp": 3.96,
+      "det_prefix_fight_hp_se_pp": 1.5,
+      "det_prefix_fight_hp_t": 2.63,
+      "mean_greedy_fight_won": 0.4256
+    },
+    "win_lowhp": {
+      "n": 0
+    }
+  },
+  "verified_by_diff_point": {
+    "step0_differs": {
+      "n": 17,
+      "mean_dpwin": 0.133,
+      "mean_greedy_wr": 0.3897,
+      "det_prefix_lift_pp": 14.34,
+      "det_prefix_se_pp": 5.72,
+      "det_prefix_t": 2.51,
+      "det_better_tie_worse": [
+        11,
+        3,
+        3
+      ],
+      "first_step_lift_pp": 6.25,
+      "first_step_se_pp": 4.42,
+      "first_step_t": 1.41,
+      "first_better_tie_worse": [
+        7,
+        7,
+        3
+      ],
+      "mean_beam_s": 8.755,
+      "mean_verify_s": 456.133,
+      "seeds": 12,
+      "det_prefix_seed_lift_pp": 14.32,
+      "det_prefix_seed_se_pp": 6.65,
+      "det_prefix_seed_t": 2.16,
+      "seeds_better_tie_worse": [
+        7,
+        4,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 18.75,
+      "det_prefix_fight_won_se_pp": 5.49,
+      "det_prefix_fight_won_t": 3.41,
+      "det_prefix_fight_hp_lift_pp": 2.92,
+      "det_prefix_fight_hp_se_pp": 1.3,
+      "det_prefix_fight_hp_t": 2.25,
+      "mean_greedy_fight_won": 0.4485
+    },
+    "later_step_differs": {
+      "n": 4,
+      "mean_dpwin": 0.1462,
+      "mean_greedy_wr": 0.25,
+      "det_prefix_lift_pp": 25.0,
+      "det_prefix_se_pp": 11.97,
+      "det_prefix_t": 2.09,
+      "det_better_tie_worse": [
+        3,
+        0,
+        1
+      ],
+      "first_step_lift_pp": 0.0,
+      "first_step_se_pp": 0.0,
+      "first_step_t": 0.0,
+      "first_better_tie_worse": [
+        0,
+        4,
+        0
+      ],
+      "mean_beam_s": 8.904,
+      "mean_verify_s": 454.16,
+      "seeds": 4,
+      "det_prefix_seed_lift_pp": 25.0,
+      "det_prefix_seed_se_pp": 11.97,
+      "det_prefix_seed_t": 2.09,
+      "seeds_better_tie_worse": [
+        3,
+        0,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 31.25,
+      "det_prefix_fight_won_se_pp": 9.88,
+      "det_prefix_fight_won_t": 3.16,
+      "det_prefix_fight_hp_lift_pp": 8.36,
+      "det_prefix_fight_hp_se_pp": 5.73,
+      "det_prefix_fight_hp_t": 1.46,
+      "mean_greedy_fight_won": 0.3281
+    }
+  },
+  "verified_by_leaf_type": {
+    "both_next_turn_only": {
+      "n": 21,
+      "mean_dpwin": 0.1355,
+      "mean_greedy_wr": 0.3631,
+      "det_prefix_lift_pp": 16.37,
+      "det_prefix_se_pp": 5.11,
+      "det_prefix_t": 3.2,
+      "det_better_tie_worse": [
+        14,
+        3,
+        4
+      ],
+      "first_step_lift_pp": 5.06,
+      "first_step_se_pp": 3.6,
+      "first_step_t": 1.41,
+      "first_better_tie_worse": [
+        7,
+        11,
+        3
+      ],
+      "mean_beam_s": 8.783,
+      "mean_verify_s": 455.757,
+      "seeds": 15,
+      "det_prefix_seed_lift_pp": 18.96,
+      "det_prefix_seed_se_pp": 5.73,
+      "det_prefix_seed_t": 3.31,
+      "seeds_better_tie_worse": [
+        10,
+        4,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 21.13,
+      "det_prefix_fight_won_se_pp": 4.85,
+      "det_prefix_fight_won_t": 4.36,
+      "det_prefix_fight_hp_lift_pp": 3.96,
+      "det_prefix_fight_hp_se_pp": 1.5,
+      "det_prefix_fight_hp_t": 2.63,
+      "mean_greedy_fight_won": 0.4256
+    },
+    "beam_has_win_or_avoids_loss": {
+      "n": 0
+    }
+  },
+  "decision_rule": {
+    "rule": "dpwin >= 0.05: seed-clustered det_prefix lift > 0 with t >= 2.0, and win stratum not < 0 with t <= -2.0",
+    "overall": {
+      "n": 21,
+      "mean_dpwin": 0.1355,
+      "mean_greedy_wr": 0.3631,
+      "det_prefix_lift_pp": 16.37,
+      "det_prefix_se_pp": 5.11,
+      "det_prefix_t": 3.2,
+      "det_better_tie_worse": [
+        14,
+        3,
+        4
+      ],
+      "first_step_lift_pp": 5.06,
+      "first_step_se_pp": 3.6,
+      "first_step_t": 1.41,
+      "first_better_tie_worse": [
+        7,
+        11,
+        3
+      ],
+      "mean_beam_s": 8.783,
+      "mean_verify_s": 455.757,
+      "seeds": 15,
+      "det_prefix_seed_lift_pp": 18.96,
+      "det_prefix_seed_se_pp": 5.73,
+      "det_prefix_seed_t": 3.31,
+      "seeds_better_tie_worse": [
+        10,
+        4,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 21.13,
+      "det_prefix_fight_won_se_pp": 4.85,
+      "det_prefix_fight_won_t": 4.36,
+      "det_prefix_fight_hp_lift_pp": 3.96,
+      "det_prefix_fight_hp_se_pp": 1.5,
+      "det_prefix_fight_hp_t": 2.63,
+      "mean_greedy_fight_won": 0.4256
+    },
+    "by_stratum": {
+      "loss": {
+        "n": 21,
+        "mean_dpwin": 0.1355,
+        "mean_greedy_wr": 0.3631,
+        "det_prefix_lift_pp": 16.37,
+        "det_prefix_se_pp": 5.11,
+        "det_prefix_t": 3.2,
+        "det_better_tie_worse": [
+          14,
+          3,
+          4
+        ],
+        "first_step_lift_pp": 5.06,
+        "first_step_se_pp": 3.6,
+        "first_step_t": 1.41,
+        "first_better_tie_worse": [
+          7,
+          11,
+          3
+        ],
+        "mean_beam_s": 8.783,
+        "mean_verify_s": 455.757,
+        "seeds": 15,
+        "det_prefix_seed_lift_pp": 18.96,
+        "det_prefix_seed_se_pp": 5.73,
+        "det_prefix_seed_t": 3.31,
+        "seeds_better_tie_worse": [
+          10,
+          4,
+          1
+        ],
+        "det_prefix_fight_won_lift_pp": 21.13,
+        "det_prefix_fight_won_se_pp": 4.85,
+        "det_prefix_fight_won_t": 4.36,
+        "det_prefix_fight_hp_lift_pp": 3.96,
+        "det_prefix_fight_hp_se_pp": 1.5,
+        "det_prefix_fight_hp_t": 2.63,
+        "mean_greedy_fight_won": 0.4256
+      }
+    },
+    "lift_ok": true,
+    "win_stratum_clear_harm": false,
+    "include": true
+  },
+  "verified_by_confirm": {
+    "confirm_dpwin>=0.05": {
+      "n": 12,
+      "mean_dpwin": 0.1576,
+      "mean_greedy_wr": 0.2865,
+      "det_prefix_lift_pp": 24.48,
+      "det_prefix_se_pp": 8.12,
+      "det_prefix_t": 3.01,
+      "det_better_tie_worse": [
+        8,
+        1,
+        3
+      ],
+      "first_step_lift_pp": 5.73,
+      "first_step_se_pp": 6.18,
+      "first_step_t": 0.93,
+      "first_better_tie_worse": [
+        3,
+        7,
+        2
+      ],
+      "mean_beam_s": 7.795,
+      "mean_verify_s": 410.034,
+      "seeds": 9,
+      "det_prefix_seed_lift_pp": 28.12,
+      "det_prefix_seed_se_pp": 8.17,
+      "det_prefix_seed_t": 3.44,
+      "seeds_better_tie_worse": [
+        7,
+        1,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 31.25,
+      "det_prefix_fight_won_se_pp": 6.92,
+      "det_prefix_fight_won_t": 4.51,
+      "det_prefix_fight_hp_lift_pp": 5.75,
+      "det_prefix_fight_hp_se_pp": 2.0,
+      "det_prefix_fight_hp_t": 2.87,
+      "mean_greedy_fight_won": 0.3385
+    },
+    "confirm_rejected_dpwin<0.05": {
+      "n": 9,
+      "mean_dpwin": 0.1062,
+      "mean_greedy_wr": 0.4653,
+      "det_prefix_lift_pp": 5.56,
+      "det_prefix_se_pp": 2.43,
+      "det_prefix_t": 2.29,
+      "det_better_tie_worse": [
+        6,
+        2,
+        1
+      ],
+      "first_step_lift_pp": 4.17,
+      "first_step_se_pp": 2.33,
+      "first_step_t": 1.79,
+      "first_better_tie_worse": [
+        4,
+        4,
+        1
+      ],
+      "mean_beam_s": 10.101,
+      "mean_verify_s": 516.722,
+      "seeds": 6,
+      "det_prefix_seed_lift_pp": 5.21,
+      "det_prefix_seed_se_pp": 2.51,
+      "det_prefix_seed_t": 2.08,
+      "seeds_better_tie_worse": [
+        3,
+        3,
+        0
+      ],
+      "det_prefix_fight_won_lift_pp": 7.64,
+      "det_prefix_fight_won_se_pp": 3.09,
+      "det_prefix_fight_won_t": 2.48,
+      "det_prefix_fight_hp_lift_pp": 1.57,
+      "det_prefix_fight_hp_se_pp": 2.14,
+      "det_prefix_fight_hp_t": 0.73,
+      "mean_greedy_fight_won": 0.5417
+    },
+    "confirm_dpwin>=0.05_t>=1.5": {
+      "n": 11,
+      "mean_dpwin": 0.1532,
+      "mean_greedy_wr": 0.2955,
+      "det_prefix_lift_pp": 26.7,
+      "det_prefix_se_pp": 8.56,
+      "det_prefix_t": 3.12,
+      "det_better_tie_worse": [
+        8,
+        0,
+        3
+      ],
+      "first_step_lift_pp": 6.25,
+      "first_step_se_pp": 6.74,
+      "first_step_t": 0.93,
+      "first_better_tie_worse": [
+        3,
+        6,
+        2
+      ],
+      "mean_beam_s": 7.677,
+      "mean_verify_s": 423.855,
+      "seeds": 8,
+      "det_prefix_seed_lift_pp": 31.64,
+      "det_prefix_seed_se_pp": 8.36,
+      "det_prefix_seed_t": 3.78,
+      "seeds_better_tie_worse": [
+        7,
+        0,
+        1
+      ],
+      "det_prefix_fight_won_lift_pp": 34.09,
+      "det_prefix_fight_won_se_pp": 6.92,
+      "det_prefix_fight_won_t": 4.93,
+      "det_prefix_fight_hp_lift_pp": 6.2,
+      "det_prefix_fight_hp_se_pp": 2.14,
+      "det_prefix_fight_hp_t": 2.9,
+      "mean_greedy_fight_won": 0.3523
+    },
+    "confirm_rejected_t": {
+      "n": 10,
+      "mean_dpwin": 0.1161,
+      "mean_greedy_wr": 0.4375,
+      "det_prefix_lift_pp": 5.0,
+      "det_prefix_se_pp": 2.24,
+      "det_prefix_t": 2.23,
+      "det_better_tie_worse": [
+        6,
+        3,
+        1
+      ],
+      "first_step_lift_pp": 3.75,
+      "first_step_se_pp": 2.12,
+      "first_step_t": 1.77,
+      "first_better_tie_worse": [
+        4,
+        5,
+        1
+      ],
+      "mean_beam_s": 10.0,
+      "mean_verify_s": 490.849,
+      "seeds": 7,
+      "det_prefix_seed_lift_pp": 4.46,
+      "det_prefix_seed_se_pp": 2.25,
+      "det_prefix_seed_t": 1.99,
+      "seeds_better_tie_worse": [
+        3,
+        4,
+        0
+      ],
+      "det_prefix_fight_won_lift_pp": 6.88,
+      "det_prefix_fight_won_se_pp": 2.86,
+      "det_prefix_fight_won_t": 2.4,
+      "det_prefix_fight_hp_lift_pp": 1.49,
+      "det_prefix_fight_hp_se_pp": 1.91,
+      "det_prefix_fight_hp_t": 0.78,
+      "mean_greedy_fight_won": 0.5062
+    },
+    "end_turn_or_confirm_t>=1.5": {
+      "n": 16,
+      "mean_dpwin": 0.1388,
+      "mean_greedy_wr": 0.293,
+      "det_prefix_lift_pp": 18.75,
+      "det_prefix_se_pp": 6.58,
+      "det_prefix_t": 2.85,
+      "det_better_tie_worse": [
+        10,
+        2,
+        4
+      ],
+      "first_step_lift_pp": 4.3,
+      "first_step_se_pp": 4.66,
+      "first_step_t": 0.92,
+      "first_better_tie_worse": [
+        4,
+        9,
+        3
+      ],
+      "mean_beam_s": 7.639,
+      "mean_verify_s": 417.283,
+      "seeds": 12,
+      "det_prefix_seed_lift_pp": 21.09,
+      "det_prefix_seed_se_pp": 7.1,
+      "det_prefix_seed_t": 2.97,
+      "seeds_better_tie_worse": [
+        8,
+        2,
+        2
+      ],
+      "det_prefix_fight_won_lift_pp": 23.83,
+      "det_prefix_fight_won_se_pp": 6.15,
+      "det_prefix_fight_won_t": 3.87,
+      "det_prefix_fight_hp_lift_pp": 4.16,
+      "det_prefix_fight_hp_se_pp": 1.65,
+      "det_prefix_fight_hp_t": 2.52,
+      "mean_greedy_fight_won": 0.3555
+    },
+    "rejected_by_stoch_confirm_gate": {
+      "n": 5,
+      "mean_dpwin": 0.1251,
+      "mean_greedy_wr": 0.5875,
+      "det_prefix_lift_pp": 8.75,
+      "det_prefix_se_pp": 3.19,
+      "det_prefix_t": 2.75,
+      "det_better_tie_worse": [
+        4,
+        1,
+        0
+      ],
+      "first_step_lift_pp": 7.5,
+      "first_step_se_pp": 3.06,
+      "first_step_t": 2.45,
+      "first_better_tie_worse": [
+        3,
+        2,
+        0
+      ],
+      "mean_beam_s": 12.446,
+      "mean_verify_s": 578.874,
+      "seeds": 4,
+      "det_prefix_seed_lift_pp": 7.81,
+      "det_prefix_seed_se_pp": 2.99,
+      "det_prefix_seed_t": 2.61,
+      "seeds_better_tie_worse": [
+        3,
+        1,
+        0
+      ],
+      "det_prefix_fight_won_lift_pp": 12.5,
+      "det_prefix_fight_won_se_pp": 3.95,
+      "det_prefix_fight_won_t": 3.16,
+      "det_prefix_fight_hp_lift_pp": 3.3,
+      "det_prefix_fight_hp_se_pp": 3.81,
+      "det_prefix_fight_hp_t": 0.87,
+      "mean_greedy_fight_won": 0.65
+    }
+  }
+}

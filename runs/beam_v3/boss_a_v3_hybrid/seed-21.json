@@ -1,0 +1,427 @@
+{
+  "seed": "4V00RWMRMD64",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "target": "boss_a",
+  "verify_horizon": "game",
+  "verify_arms": [
+    "greedy",
+    "first_step",
+    "det_prefix"
+  ],
+  "reached_target": true,
+  "target_entry_hp": 0.6471,
+  "target_entry_pwin": 0.752,
+  "turns_searched": 13,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [
+    {
+      "turn": 1,
+      "step": 729,
+      "cur_pwin": 0.752,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 1,
+      "best_stop_reason": "stoch:card_drawn",
+      "greedy_seq_len": 4,
+      "beam_seq_len": 2,
+      "greedy_leaf_pwin": 0.81195,
+      "beam_leaf_pwin": 0.82445,
+      "dpwin": 0.01251,
+      "k1_se": 0.01648,
+      "k1_t": 0.759,
+      "k1_pos_tie_neg": [
+        3,
+        0,
+        3
+      ],
+      "dval": 0.00342,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.402,
+      "beam_leaf_hp": 0.4951,
+      "beam_s": 10.451
+    },
+    {
+      "turn": 2,
+      "step": 733,
+      "cur_pwin": 0.8333,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 7,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.85546,
+      "beam_leaf_pwin": 0.85546,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3758,
+      "beam_leaf_hp": 0.3758,
+      "beam_s": 12.838
+    },
+    {
+      "turn": 3,
+      "step": 740,
+      "cur_pwin": 0.8129,
+      "n_finalists": 3,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 5,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.80792,
+      "beam_leaf_pwin": 0.80792,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3873,
+      "beam_leaf_hp": 0.3873,
+      "beam_s": 6.85
+    },
+    {
+      "turn": 4,
+      "step": 744,
+      "cur_pwin": 0.8311,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 6,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.83267,
+      "beam_leaf_pwin": 0.83267,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3922,
+      "beam_leaf_hp": 0.3922,
+      "beam_s": 13.445
+    },
+    {
+      "turn": 5,
+      "step": 750,
+      "cur_pwin": 0.8322,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 4,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.86295,
+      "beam_leaf_pwin": 0.86295,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3824,
+      "beam_leaf_hp": 0.3824,
+      "beam_s": 9.43
+    },
+    {
+      "turn": 6,
+      "step": 754,
+      "cur_pwin": 0.8625,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 0,
+      "best_stop_reason": "end_turn",
+      "greedy_seq_len": 5,
+      "beam_seq_len": 4,
+      "greedy_leaf_pwin": 0.84424,
+      "beam_leaf_pwin": 0.86141,
+      "dpwin": 0.01716,
+      "k1_se": 0.00419,
+      "k1_t": 4.105,
+      "k1_pos_tie_neg": [
+        6,
+        0,
+        0
+      ],
+      "dval": 0.01458,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3529,
+      "beam_leaf_hp": 0.3431,
+      "beam_s": 9.523
+    },
+    {
+      "turn": 7,
+      "step": 759,
+      "cur_pwin": 0.8606,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 1,
+      "best_stop_reason": "stoch:card_drawn",
+      "greedy_seq_len": 5,
+      "beam_seq_len": 4,
+      "greedy_leaf_pwin": 0.8762,
+      "beam_leaf_pwin": 0.88795,
+      "dpwin": 0.01175,
+      "k1_se": 0.01284,
+      "k1_t": 0.916,
+      "k1_pos_tie_neg": [
+        3,
+        2,
+        1
+      ],
+      "dval": 0.01572,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3529,
+      "beam_leaf_hp": 0.3529,
+      "beam_s": 12.098
+    },
+    {
+      "turn": 8,
+      "step": 764,
+      "cur_pwin": 0.8872,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 3,
+      "best_stop_reason": "stoch:draw_pile_changed",
+      "greedy_seq_len": 6,
+      "beam_seq_len": 4,
+      "greedy_leaf_pwin": 0.89396,
+      "beam_leaf_pwin": 0.9007,
+      "dpwin": 0.00673,
+      "k1_se": 0.00673,
+      "k1_t": 1.0,
+      "k1_pos_tie_neg": [
+        1,
+        5,
+        0
+      ],
+      "dval": 0.00788,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3529,
+      "beam_leaf_hp": 0.3529,
+      "beam_s": 13.734
+    },
+    {
+      "turn": 9,
+      "step": 771,
+      "cur_pwin": 0.8775,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 6,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.86924,
+      "beam_leaf_pwin": 0.86924,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.335,
+      "beam_leaf_hp": 0.335,
+      "beam_s": 12.93
+    },
+    {
+      "turn": 10,
+      "step": 777,
+      "cur_pwin": 0.8948,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 0,
+      "best_stop_reason": "stoch:card_drawn",
+      "greedy_seq_len": 5,
+      "beam_seq_len": 2,
+      "greedy_leaf_pwin": 0.91043,
+      "beam_leaf_pwin": 0.91645,
+      "dpwin": 0.00602,
+      "k1_se": 0.00997,
+      "k1_t": 0.602,
+      "k1_pos_tie_neg": [
+        2,
+        0,
+        4
+      ],
+      "dval": 0.00592,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.3529,
+      "beam_leaf_hp": 0.3529,
+      "beam_s": 10.598
+    },
+    {
+      "turn": 11,
+      "step": 781,
+      "cur_pwin": 0.906,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 7,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.86503,
+      "beam_leaf_pwin": 0.86503,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 5,
+        "POST_FIGHT_OBS": 1
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 5,
+        "POST_FIGHT_OBS": 1
+      },
+      "greedy_leaf_hp": 0.3399,
+      "beam_leaf_hp": 0.3399,
+      "beam_s": 13.167
+    },
+    {
+      "turn": 12,
+      "step": 786,
+      "cur_pwin": 0.8808,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 5,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.87357,
+      "beam_leaf_pwin": 0.87357,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.2647,
+      "beam_leaf_hp": 0.2647,
+      "beam_s": 9.742
+    },
+    {
+      "turn": 13,
+      "step": 791,
+      "cur_pwin": 0.8948,
+      "n_finalists": 6,
+      "beam_chosen_differs": false,
+      "first_diff_idx": -1,
+      "best_stop_reason": "greedy_baseline",
+      "greedy_seq_len": 3,
+      "beam_seq_len": 0,
+      "greedy_leaf_pwin": 0.89479,
+      "beam_leaf_pwin": 0.89479,
+      "dpwin": 0.0,
+      "k1_se": 0.0,
+      "k1_t": 0.0,
+      "k1_pos_tie_neg": [
+        0,
+        6,
+        0
+      ],
+      "dval": 0.0,
+      "greedy_leaf_statuses": {
+        "POST_FIGHT_OBS": 6
+      },
+      "beam_leaf_statuses": {
+        "POST_FIGHT_OBS": 6
+      },
+      "greedy_leaf_hp": 0.2647,
+      "beam_leaf_hp": 0.2647,
+      "beam_s": 8.343
+    }
+  ],
+  "seconds": 404.3
+}

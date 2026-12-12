@@ -1,0 +1,301 @@
+{
+  "character": "FOOL",
+  "ascension": 10,
+  "game": "v0.114.0",
+  "policy_version": 255133,
+  "source": "FOOL-a10-dev1000",
+  "eligible": 896,
+  "decision": "first observed Act 3 card reward at floor 44..47 with >=2 distinct visible cards",
+  "sampling": "first 32 by SHA256('fool-late-reward-v1/' + seed); no outcome filtering",
+  "cases": [
+    {
+      "seed": "64YX1KRALSN3",
+      "floor": 45,
+      "visible_cards": [
+        "WREST",
+        "WAH_SWEEP",
+        "SERRATED_ARROWS"
+      ]
+    },
+    {
+      "seed": "ANL1UWJMZ09J",
+      "floor": 46,
+      "visible_cards": [
+        "SHOW_OFF",
+        "WAH_SWEEP",
+        "WAH_TOUCH"
+      ]
+    },
+    {
+      "seed": "7PH3AYLPJUTH",
+      "floor": 44,
+      "visible_cards": [
+        "ARROW_STAB",
+        "HOBBLING_SHOT",
+        "WAH_HAMMER"
+      ]
+    },
+    {
+      "seed": "4LFCM0W9FAB6",
+      "floor": 44,
+      "visible_cards": [
+        "CHAOS",
+        "SUPERMASSIVE",
+        "SUMMON_FORTH"
+      ]
+    },
+    {
+      "seed": "1AHS24KCGG6H",
+      "floor": 44,
+      "visible_cards": [
+        "PUNCH_OF_JOY",
+        "KI_HOP",
+        "SERRATED_ARROWS"
+      ]
+    },
+    {
+      "seed": "7NZ2TCPK67UQ",
+      "floor": 44,
+      "visible_cards": [
+        "WAH_HAMMER",
+        "ARROW_STAB",
+        "RECALL"
+      ]
+    },
+    {
+      "seed": "WNHSKR6WZCRA",
+      "floor": 44,
+      "visible_cards": [
+        "WAH_SWEEP",
+        "JEST",
+        "BOW_SMACK"
+      ]
+    },
+    {
+      "seed": "2MDQ1G80DNQ6",
+      "floor": 44,
+      "visible_cards": [
+        "CHO_FIRM",
+        "MOURNING_BLOW",
+        "EPIC_RETRIEVAL"
+      ]
+    },
+    {
+      "seed": "KEGJMYEK78AD",
+      "floor": 45,
+      "visible_cards": [
+        "KI_REST",
+        "RECALL",
+        "DEEP_STRETCH"
+      ]
+    },
+    {
+      "seed": "UHVXSC1I551R",
+      "floor": 45,
+      "visible_cards": [
+        "VITRIOL",
+        "LOCKED_IN",
+        "HARMONIC_SHIELD"
+      ]
+    },
+    {
+      "seed": "58XX4BNTPP39",
+      "floor": 44,
+      "visible_cards": [
+        "BLOSSOM_SHOT",
+        "EPIC_RETRIEVAL",
+        "JEST"
+      ]
+    },
+    {
+      "seed": "EHDMFUZ5SZF0",
+      "floor": 44,
+      "visible_cards": [
+        "CHO_READY",
+        "CHO_BARBS",
+        "QUICK_SHOT"
+      ]
+    },
+    {
+      "seed": "NE0Q7RR85G4A",
+      "floor": 45,
+      "visible_cards": [
+        "CHO_LIMBS",
+        "WAH_SWEEP",
+        "KI_WHIP"
+      ]
+    },
+    {
+      "seed": "57J99XJUMBPA",
+      "floor": 44,
+      "visible_cards": [
+        "CHO_BARBS",
+        "JEST",
+        "RHYTHM_STRIKE"
+      ]
+    },
+    {
+      "seed": "BUIJCF3GANAQ",
+      "floor": 44,
+      "visible_cards": [
+        "KI_HOP",
+        "DEEP_STRETCH",
+        "QUICK_SHOT"
+      ]
+    },
+    {
+      "seed": "X6WS535HE3SD",
+      "floor": 44,
+      "visible_cards": [
+        "MOURNING_BLOW",
+        "WAH_SWEEP",
+        "RECALL"
+      ]
+    },
+    {
+      "seed": "VMMS8F2P8YQ9",
+      "floor": 45,
+      "visible_cards": [
+        "KI_VERSE",
+        "WHISTLING_ARROWS",
+        "WAH_TOUCH"
+      ]
+    },
+    {
+      "seed": "OYQERQYBW13R",
+      "floor": 44,
+      "visible_cards": [
+        "NOCK",
+        "RHYTHM_STRIKE",
+        "QUICK_SHOT"
+      ]
+    },
+    {
+      "seed": "P85S8TYPUQM6",
+      "floor": 45,
+      "visible_cards": [
+        "BOW_SMACK",
+        "LOCKED_IN",
+        "EXPLOSIVE_ARROWS"
+      ]
+    },
+    {
+      "seed": "VWPBB9J9LKM1",
+      "floor": 45,
+      "visible_cards": [
+        "KI_REST",
+        "NOCK",
+        "DEEP_STRETCH"
+      ]
+    },
+    {
+      "seed": "R1BT04ID7NFA",
+      "floor": 44,
+      "visible_cards": [
+        "NOCK",
+        "WAH_TOUCH",
+        "JEST"
+      ]
+    },
+    {
+      "seed": "A0J6S901N2BT",
+      "floor": 45,
+      "visible_cards": [
+        "CHO_BARBS",
+        "ARROW_STAB",
+        "CHO_FIRM",
+        "HIDDEN_ROOTS"
+      ]
+    },
+    {
+      "seed": "VXIPA9OD139F",
+      "floor": 45,
+      "visible_cards": [
+        "VITRIOL",
+        "SORROWFUL_STRIKE",
+        "SERRATED_ARROWS"
+      ]
+    },
+    {
+      "seed": "EKLHHD73K63D",
+      "floor": 45,
+      "visible_cards": [
+        "KI_HOP",
+        "SORROWFUL_STRIKE",
+        "WAH_SWEEP"
+      ]
+    },
+    {
+      "seed": "HYX02BDGE8VQ",
+      "floor": 44,
+      "visible_cards": [
+        "QUIVER",
+        "KI_HOP",
+        "TWIN_SHOT"
+      ]
+    },
+    {
+      "seed": "M9S38BRH6H75",
+      "floor": 44,
+      "visible_cards": [
+        "HEAVY_SHOT",
+        "WAH_KI",
+        "CHO_READY"
+      ]
+    },
+    {
+      "seed": "L1FSWZK6LCA8",
+      "floor": 44,
+      "visible_cards": [
+        "LOCKED_IN",
+        "HEAVY_SHOT",
+        "KI_CHANT"
+      ]
+    },
+    {
+      "seed": "Y4R3HVPH3159",
+      "floor": 44,
+      "visible_cards": [
+        "EPIC_RETRIEVAL",
+        "NOCK",
+        "KI_WHIP"
+      ]
+    },
+    {
+      "seed": "XP0BWXRU3BRG",
+      "floor": 44,
+      "visible_cards": [
+        "CHO_READY",
+        "CHO_BARBS",
+        "CHO_FIRM"
+      ]
+    },
+    {
+      "seed": "WG87W7628P80",
+      "floor": 44,
+      "visible_cards": [
+        "MELODIC_SHOT",
+        "QUIETUS",
+        "LULLABY"
+      ]
+    },
+    {
+      "seed": "UMVW1J7TM7TW",
+      "floor": 45,
+      "visible_cards": [
+        "TRICK_SHOT",
+        "CHO_READY",
+        "RECALL"
+      ]
+    },
+    {
+      "seed": "ETFHSZT1FJYM",
+      "floor": 46,
+      "visible_cards": [
+        "TWIN_SHOT",
+        "TUNE",
+        "WREST"
+      ]
+    }
+  ]
+}

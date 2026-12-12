@@ -1,0 +1,46 @@
+{
+  "seed": "MUM90FH4PU4L",
+  "stratum": "win_lowhp",
+  "dev1000_win": true,
+  "greedy_win": true,
+  "reached_boss_b": true,
+  "boss_b_entry_hp": 0.5974,
+  "boss_b_entry_pwin": 0.9497,
+  "turns_searched": 1,
+  "turns_verified": 0,
+  "aborts": 0,
+  "turns": [
+    {
+      "turn": 1,
+      "step": 895,
+      "cur_pwin": 0.9497,
+      "n_finalists": 6,
+      "beam_chosen_differs": true,
+      "first_diff_idx": 0,
+      "best_stop_reason": "stoch:card_drawn",
+      "greedy_seq_len": 7,
+      "beam_seq_len": 2,
+      "greedy_leaf_pwin": 0.93969,
+      "beam_leaf_pwin": 0.94264,
+      "dpwin": 0.00295,
+      "k1_se": 0.00266,
+      "k1_t": 1.108,
+      "k1_pos_tie_neg": [
+        2,
+        4,
+        0
+      ],
+      "dval": 6e-05,
+      "greedy_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "beam_leaf_statuses": {
+        "NEXT_TURN": 6
+      },
+      "greedy_leaf_hp": 0.5065,
+      "beam_leaf_hp": 0.5368,
+      "beam_s": 2.32
+    }
+  ],
+  "seconds": 28.11
+}

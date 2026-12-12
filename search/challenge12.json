@@ -1,0 +1,30 @@
+{
+ "name": "FOOL-final-search-development-challenge12",
+ "seeds": [
+  "GGHJRN2NP0PR",
+  "7LJ3ABNTARKD",
+  "GC2EQY0KC7B4",
+  "4WNUMEAYQ7A4",
+  "443HTC8GVBXW",
+  "44FFB66E37HY",
+  "JAHF77CS017A",
+  "YXH5274LX1K3",
+  "EZ9KHL00QARW",
+  "N09US61QJS2T",
+  "FK3VRRCZ50S6",
+  "2UBPGVH1UEJU"
+ ],
+ "lineups": [
+  "FOOL"
+ ],
+ "ascensions": [
+  10
+ ],
+ "created": "2026-11-22 18:55:18",
+ "generator": {
+  "source": "pcg64",
+  "rng_seed": 2026112304,
+  "base_300": "FOOL-a10.json",
+  "note": "accelerate-90-1123 item #4: 300 strack seeds + 700 fresh disjoint dev seeds (0 overlap with any formal/holdout/accept panel)"
+ }
+}
